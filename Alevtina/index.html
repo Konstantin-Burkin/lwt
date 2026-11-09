@@ -1,0 +1,1085 @@
+<!DOCTYPE html>
+<html lang="ru" dir="ltr">
+  <head>
+    <meta charset="utf-8" />
+    <title>Психолог — консультации онлайн и офлайн</title>
+
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="color-scheme" content="dark light" />
+    <meta
+      name="description"
+      content="Психолог (КПТ): опыт, образование, сообщества, форматы и стоимость. Запись в Telegram."
+    />
+
+ <link rel="icon" type="image/png" sizes="32x32" href="/favicon-96x96.png" />
+ 
+    <link rel="stylesheet" href="/css/bootstrap.min.css">
+    <link rel="stylesheet" href="/css/all.min.css">
+    <link rel="stylesheet" href="/css/style.css" />
+
+    <link rel="stylesheet" href="/css/psychologist.css" />
+
+    <style>
+      .edu-grid.is-collapsed .edu-item:nth-child(n + 5) {
+        display: none;
+      }
+
+      .edu-card img {
+        width: 100%;
+        height: auto;
+        display: block;
+        object-fit: cover;
+      }
+
+      .lightbox {
+        position: fixed;
+        inset: 0;
+        background: rgba(0, 0, 0, 0.82);
+        display: none;
+        align-items: center;
+        justify-content: center;
+        z-index: 2000;
+        padding: clamp(12px, 3vw, 24px);
+      }
+      .lightbox.open {
+        display: flex;
+      }
+
+      .lightbox__stage {
+        position: relative;
+        max-width: min(92vw, 1200px);
+        max-height: 86vh;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+      }
+      .lightbox__img,
+      .lightbox__frame {
+        max-width: 100%;
+        max-height: 86vh;
+        display: block;
+        border: 0;
+        background: transparent;
+        box-shadow: 0 10px 30px rgba(0, 0, 0, 0.6);
+        border-radius: 12px;
+      }
+      .lightbox__frame {
+        width: min(92vw, 1200px);
+        height: 86vh;
+      }
+
+      .lightbox__close {
+        position: absolute;
+        top: 18px;
+        right: 18px;
+        width: 42px;
+        height: 42px;
+        border-radius: 50%;
+        border: 1px solid rgba(255, 255, 255, 0.3);
+        background: rgba(255, 255, 255, 0.06);
+        cursor: pointer;
+      }
+      .lightbox__close::before,
+      .lightbox__close::after {
+        content: "";
+        position: absolute;
+        left: 50%;
+        top: 50%;
+        width: 20px;
+        height: 2px;
+        background: #fff;
+        border-radius: 2px;
+      }
+      .lightbox__close::before {
+        transform: translate(-50%, -50%) rotate(45deg);
+      }
+      .lightbox__close::after {
+        transform: translate(-50%, -50%) rotate(-45deg);
+      }
+
+      /* Навигация  */
+      .lightbox__nav {
+        position: absolute;
+        top: 50%;
+        transform: translateY(-50%);
+        width: clamp(44px, 5vw, 64px);
+        height: clamp(44px, 5vw, 64px);
+        border-radius: 50%;
+        border: 1px solid rgba(255, 255, 255, 0.35);
+        background: rgba(255, 255, 255, 0.08);
+        color: #fff;
+        display: grid;
+        place-items: center;
+        cursor: pointer;
+        transition: transform 0.2s, background 0.2s, border-color 0.2s;
+      }
+      .lightbox__nav:hover {
+        transform: translateY(-50%) scale(1.06);
+        background: rgba(255, 255, 255, 0.14);
+        border-color: #fff;
+      }
+      .lightbox__prev {
+        left: clamp(8px, 2vw, 22px);
+      }
+      .lightbox__next {
+        right: clamp(8px, 2vw, 22px);
+      }
+      .lightbox__nav svg {
+        width: 60%;
+        height: 60%;
+      }
+
+      .lightbox__counter {
+        position: absolute;
+        left: 50%;
+        transform: translateX(-50%);
+        bottom: clamp(8px, 2vw, 20px);
+        color: #fff;
+        font-weight: 600;
+        background: rgba(255, 255, 255, 0.08);
+        border: 1px solid rgba(255, 255, 255, 0.2);
+        border-radius: 999px;
+        padding: 0.4rem 0.75rem;
+        font-size: 0.95rem;
+      }
+
+      .lightbox__zone {
+        position: absolute;
+        top: 0;
+        bottom: 0;
+        width: 28%;
+      }
+      .lightbox__zone--left {
+        left: 0;
+      }
+      .lightbox__zone--right {
+        right: 0;
+      }
+      @media (max-width: 575.98px) {
+        .lightbox__stage {
+          max-height: 80vh;
+        }
+        .lightbox__img,
+        .lightbox__frame {
+          max-height: 80vh;
+        }
+        .lightbox__zone {
+          width: 34%;
+        }
+      }
+    </style>
+    <!-- Yandex.Metrika counter -->
+<script type="text/javascript">
+    (function(m,e,t,r,i,k,a){
+        m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};
+        m[i].l=1*new Date();
+        for (var j = 0; j < document.scripts.length; j++) {if (document.scripts[j].src === r) { return; }}
+        k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)
+    })(window, document,'script','https://mc.yandex.ru/metrika/tag.js?id=105220135', 'ym');
+
+    ym(105220135, 'init', {ssr:true, webvisor:true, clickmap:true, ecommerce:"dataLayer", accurateTrackBounce:true, trackLinks:true});
+</script>
+<noscript><div><img src="https://mc.yandex.ru/watch/105220135" style="position:absolute; left:-9999px;" alt="" /></div></noscript>
+<!-- /Yandex.Metrika counter -->
+
+  </head>
+
+  <body>
+    <a class="skip-link" href="#main">Перейти к содержимому</a>
+
+    <!-- Header -->
+   <header id="header" class="site-header" role="banner">
+  <nav class="navbar navbar-expand-lg" aria-label="Основная навигация">
+    <div class="container-fluid px-4">
+      <!-- Логотип -->
+      <a class="navbar-brand fw-bold" href="/">
+        <img
+          class="header__logo-test"
+          src="/assets/img/логотип2.png"
+          alt="LWT Logo"
+          height="40"
+        />
+      </a>
+
+      <!-- Соцсети (мобильная версия — вместо бургера) -->
+      <div class="socials-mobile d-lg-none ms-auto d-flex align-items-center gap-3" aria-label="Соцсети">
+        <a
+          href="https://wa.me/79684299277"
+          target="_blank"
+          rel="noopener"
+          aria-label="WhatsApp"
+        >
+          <i class="fa-brands fa-whatsapp"></i>
+        </a>
+        <a
+          href="https://t.me/blackcrow_o"
+          target="_blank"
+          rel="noopener"
+          aria-label="Telegram: @blackcrow_o"
+        >
+          <i class="fa-brands fa-telegram"></i>
+        </a>
+      </div>
+
+      <!-- Десктоп-версия (меню + соцсети) -->
+      <div class="d-none d-lg-flex align-items-center ms-auto" id="navMain">
+        <!-- Меню -->
+        <ul class="navbar-nav ms-lg-4 gap-lg-2">
+          <li class="nav-item">
+            <a class="nav-link" href="/">Главная</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link active" href="#portfolio" data-open="portfolio">Психолог</a>
+          </li>
+        </ul>
+
+        <!-- Соцсети (десктоп) -->
+        <div class="socials-desktop ms-4" aria-label="Соцсети">
+          <ul class="mb-0">
+            <li>
+              <a
+                class="social"
+                href="https://wa.me/79684299277"
+                target="_blank"
+                rel="noopener"
+                aria-label="WhatsApp"
+              >
+                <i class="fa-brands fa-whatsapp"></i>
+              </a>
+            </li>
+            <li>
+              <a
+                class="social"
+                href="https://t.me/blackcrow_o"
+                target="_blank"
+                rel="noopener"
+                aria-label="Telegram"
+              >
+                <i class="fa-brands fa-telegram"></i>
+              </a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </nav>
+</header>
+
+
+    <main id="app" class="site-main" role="main">
+      <!-- ===== HERO ===== -->
+      <section
+        id="main"
+        class="section hero active"
+        aria-label="Вступительный экран"
+      >
+        <div id="particles-js" aria-hidden="true"></div>
+
+        <div class="container-fluid h-100">
+          <div class="row h-100 g-0">
+            <!-- Лево: заголовок -->
+            <div class="col-12 col-lg-8 hero-left d-flex align-items-center">
+              <div class="hero-left__inner px-4 px-lg-5">
+                <span class="headline__subtitle">Психолог КПТ</span>
+
+                <h1 class="title">
+                  <span class="title-prefix">Помогу поверить в себя</span><br />
+                  и научу себя слышать
+                </h1>
+
+                <p class="lead">
+                  Работаю с КПТСР, ПТСР, ГТР, депрессией, тревожными
+                  расстройствами, ОКР, БАР, фобиями, паническими атаками;
+                  нехимическими зависимостями. Поддержка при смене профессии и
+                  поиске себя. Семейные и рабочие отношения, личные границы.
+                </p>
+
+                <div class="intro__buttons actions">
+                  <a
+                    class="hover-white hover-white-s"
+                    href="#details"
+                    data-open="portfolio"
+                    data-scroll="#details"
+                  >
+                    <em></em> Подробнее
+                  </a>
+                  <a
+                    class="hover-white hover-white-s"
+                    href="https://t.me/blackcrow_o"
+                    target="_blank"
+                    rel="noopener"
+                  >
+                    <em></em> Написать мне
+                  </a>
+                </div>
+              </div>
+            </div>
+
+            <!-- Право: фото (в hero) -->
+            <aside class="col-12 col-lg-4 hero-right">
+              <div class="video-panel" aria-label="Фото психолога">
+                <img
+                  class="video-panel__video object-cover-center-right"
+                  src="/assets/img/psychologist/шкаф.jpg"
+                  alt="Портрет психолога"
+                />
+              </div>
+            </aside>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===== CONTENT ===== -->
+      <section
+        id="portfolio"
+        class="section portfolio"
+        aria-labelledby="portfolio-heading"
+      >
+        <div id="particles-portfolio" aria-hidden="true"></div>
+
+        <div class="container tabs-wrap">
+          <!-- Контролы -->
+          <div class="inner__container">
+            <div class="container-fluid p-0">
+              <div class="row g-0">
+                <div class="col-12">
+                  <div class="menudata__controls">
+                    <div class="controls__content">
+                      <div class="container-fluid p-0">
+                        <div class="row g-0 align-items-center">
+                          <div class="col-8">
+                            <a
+                              href="#0"
+                              id="portfolio-back"
+                              class="btn-back btn-round-mobile btn-home btn-light-mobile hover-white hover-white-s"
+                              data-open="main"
+                            >
+                              <em></em><span class="btn-caption">Назад</span>
+                            </a>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                  <!-- /menudata__controls -->
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Заголовок -->
+          <header class="section-head text-center mb-4">
+            <h2 id="portfolio-heading" class="portfolio-title h1 fw-bold">
+              Психолог — Решитова Алевтина Юрьевна
+            </h2>
+            <p class="text-muted"></p>
+          </header>
+
+          <!-- ====== Двухколоночный блок ====== -->
+          <div class="inner__container" id="details">
+            <div class="container-fluid px-2 px-md-3 px-lg-4">
+              <div class="row g-4 align-items-start">
+                <!-- ЛЕВАЯ КОЛОНКА: Фото + Документы -->
+                <div class="col-12 col-lg-5">
+                  <!-- Фото -->
+                  <figure class="my-gallery__item p-3 bg portrait-card">
+                    <div class="portrait-circle">
+                      <img
+                        src="/assets/img/psychologist/Alya.jpg"
+                        alt="Психолог — фото"
+                      />
+                    </div>
+                    <figcaption class="my-gallery__description">
+                      <h4 class="mb-1">
+                        Психолог, когнитивно-поведенческая терапия (КПТ)
+                      </h4>
+                      <p class="m-0 text-muted small"></p>
+                    </figcaption>
+                  </figure>
+
+                  <!-- Документы -->
+                  <div class="my-gallery__item p-3 mt-4 bg">
+                    <h4 class="mb-3">Документы об образовании</h4>
+
+                    <div class="row g-3 edu-grid is-collapsed" id="eduDocs">
+                      <!-- Диплом (3 страницы) -->
+                      <div class="col-6 edu-item">
+                        <a
+                          href="/assets/img/psychologist/Диплом переподготовка1.jpg"
+                          class="edu-card block-rounded-l"
+                          data-lightbox="doc"
+                          data-pages='[
+                             "/assets/img/psychologist/Диплом переподготовка1.jpg",
+                             "/assets/img/psychologist/Диплом переподготовка2.jpg",
+                             "/assets/img/psychologist/Диплом переподготовка3.jpg"
+                           ]'
+                          title="РГГУ — профессиональная переподготовка «Психология личности» (3 страницы)"
+                        >
+                          <img
+                            src="/assets/img/psychologist/Диплом переподготовка1.jpg"
+                            alt="РГГУ — диплом профессиональной переподготовки «Психология личности», стр. 1"
+                            loading="lazy"
+                          />
+                          <span class="edu-card__caption"
+                            >РГГУ — диплом (3 стр.)</span
+                          >
+                        </a>
+                      </div>
+
+                      <!-- АКПП — удостоверение -->
+                      <div class="col-6 edu-item">
+                        <a
+                          href="/assets/img/psychologist/Решитова.jpg"
+                          class="edu-card block-rounded-l"
+                          data-lightbox="doc"
+                          title="АКПП — удостоверение/сертификат участника программ обучения"
+                        >
+                          <img
+                            src="/assets/img/psychologist/Решитова.jpg"
+                            alt="АКПП — удостоверение/сертификат участника программ обучения"
+                            loading="lazy"
+                          />
+                          <span class="edu-card__caption"
+                            >АКПП — удостоверение</span
+                          >
+                        </a>
+                      </div>
+
+                      <!-- Сертификаты АКПП -->
+                      <div class="col-6 edu-item">
+                        <a
+                          href="/assets/img/psychologist/vuz_sert_415462.jpg"
+                          class="edu-card block-rounded-l"
+                          data-lightbox="doc"
+                          title="АКПП — «Основы когнитивно-поведенческой психотерапии: теория и практика»"
+                        >
+                          <img
+                            src="/assets/img/psychologist/vuz_sert_415462.jpg"
+                            alt="Сертификат АКПП — «Основы когнитивно-поведенческой психотерапии: теория и практика»"
+                            loading="lazy"
+                          />
+                          <span class="edu-card__caption"
+                            >АКПП — основы КПТ</span
+                          >
+                        </a>
+                      </div>
+
+                      <div class="col-6 edu-item">
+                        <a
+                          href="/assets/img/psychologist/vuz_sert_422354.jpg"
+                          class="edu-card block-rounded-l"
+                          data-lightbox="doc"
+                          title="АКПП — «Введение в терапию. Терапевтические отношения»"
+                        >
+                          <img
+                            src="/assets/img/psychologist/vuz_sert_422354.jpg"
+                            alt="Сертификат АКПП — «Введение в терапию. Терапевтические отношения»"
+                            loading="lazy"
+                          />
+                          <span class="edu-card__caption"
+                            >АКПП — отношения</span
+                          >
+                        </a>
+                      </div>
+
+                      <div class="col-6 edu-item">
+                        <a
+                          href="/assets/img/psychologist/vuz_sert_431854.jpg"
+                          class="edu-card block-rounded-l"
+                          data-lightbox="doc"
+                          title="АКПП — «Концептуализация и реструктуризация дисфункциональных убеждений»"
+                        >
+                          <img
+                            src="/assets/img/psychologist/vuz_sert_431854.jpg"
+                            alt="Сертификат АКПП — «Концептуализация и реструктуризация иррациональных убеждений»"
+                            loading="lazy"
+                          />
+                          <span class="edu-card__caption"
+                            >АКПП — реструктуризация</span
+                          >
+                        </a>
+                      </div>
+
+                      <div class="col-6 edu-item">
+                        <a
+                          href="/assets/img/psychologist/vuz_sert_435178.jpg"
+                          class="edu-card block-rounded-l"
+                          data-lightbox="doc"
+                          title="АКПП — «Когнитивная терапия»"
+                        >
+                          <img
+                            src="/assets/img/psychologist/vuz_sert_435178.jpg"
+                            alt="Сертификат АКПП — «Когнитивная терапия»"
+                            loading="lazy"
+                          />
+                          <span class="edu-card__caption"
+                            >АКПП — когнитивная терапия</span
+                          >
+                        </a>
+                      </div>
+
+                      <div class="col-6 edu-item">
+                        <a
+                          href="/assets/img/psychologist/vuz_sert_441357.jpg"
+                          class="edu-card block-rounded-l"
+                          data-lightbox="doc"
+                          title="АКПП — «Рационально-эмотивно-поведенческая терапия (РЭПТ)»"
+                        >
+                          <img
+                            src="/assets/img/psychologist/vuz_sert_441357.jpg"
+                            alt="Сертификат АКПП — «Рационально-эмотивно-поведенческая терапия (РЭПТ)»"
+                            loading="lazy"
+                          />
+                          <span class="edu-card__caption">АКПП — РЭПТ</span>
+                        </a>
+                      </div>
+
+                      <div class="col-6 edu-item">
+                        <a
+                          href="/assets/img/psychologist/vuz_sert_452111.jpg"
+                          class="edu-card block-rounded-l"
+                          data-lightbox="doc"
+                          title="АКПП — «Основы поведенческой терапии»"
+                        >
+                          <img
+                            src="/assets/img/psychologist/vuz_sert_452111.jpg"
+                            alt="Сертификат АКПП — «Основы поведенческой терапии»"
+                            loading="lazy"
+                          />
+                          <span class="edu-card__caption"
+                            >АКПП — поведенческая терапия</span
+                          >
+                        </a>
+                      </div>
+
+                      <div class="col-6 edu-item">
+                        <a
+                          href="/assets/img/psychologist/vuz_sert_458297.jpg"
+                          class="edu-card block-rounded-l"
+                          data-lightbox="doc"
+                          title="АКПП — «КПТ тревожных расстройств: паническое расстройство, агорафобия, социофобия и др.»"
+                        >
+                          <img
+                            src="/assets/img/psychologist/vuz_sert_458297.jpg"
+                            alt="Сертификат АКПП — КПТ тревожных расстройств (панические атаки, агорафобия, социофобия)"
+                            loading="lazy"
+                          />
+                          <span class="edu-card__caption"
+                            >АКПП — тревожные расстройства</span
+                          >
+                        </a>
+                      </div>
+
+                      <div class="col-6 edu-item">
+                        <a
+                          href="/assets/img/psychologist/vuz_sert_462129.jpg"
+                          class="edu-card block-rounded-l"
+                          data-lightbox="doc"
+                          title="АКПП — «Когнитивно-поведенческая терапия депрессивных расстройств»"
+                        >
+                          <img
+                            src="/assets/img/psychologist/vuz_sert_462129.jpg"
+                            alt="Сертификат АКПП — КПТ депрессивных расстройств"
+                            loading="lazy"
+                          />
+                          <span class="edu-card__caption"
+                            >АКПП — депрессия</span
+                          >
+                        </a>
+                      </div>
+
+                      <div class="col-6 edu-item">
+                        <a
+                          href="/assets/img/psychologist/vuz_sert_469146.jpg"
+                          class="edu-card block-rounded-l"
+                          data-lightbox="doc"
+                          title="АКПП — «Когнитивно-поведенческая терапия зависимого поведения»"
+                        >
+                          <img
+                            src="/assets/img/psychologist/vuz_sert_469146.jpg"
+                            alt="Сертификат АКПП — КПТ зависимого поведения"
+                            loading="lazy"
+                          />
+                          <span class="edu-card__caption"
+                            >АКПП — зависимое поведение</span
+                          >
+                        </a>
+                      </div>
+
+                      <div class="col-6 edu-item">
+                        <a
+                          href="/assets/img/psychologist/vuz_sert_538683.jpg"
+                          class="edu-card block-rounded-l"
+                          data-lightbox="doc"
+                          title="МИР КПТ — «Оказание психологической помощи в кризисных ситуациях»"
+                        >
+                          <img
+                            src="/assets/img/psychologist/vuz_sert_538683.jpg"
+                            alt="Сертификат МИР КПТ — «Оказание психологической помощи в кризисных ситуациях»"
+                            loading="lazy"
+                          />
+                          <span class="edu-card__caption"
+                            >МИР КПТ — кризисная помощь</span
+                          >
+                        </a>
+                      </div>
+                    </div>
+
+                    <div class="text-center mt-2">
+                      <button id="eduToggle" class="hover-white hover-white-s">
+                        <em></em><span class="caption">Показать все</span>
+                      </button>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- ПРАВАЯ КОЛОНКА: Описание + Форматы -->
+                <div class="col-12 col-lg-7 bg">
+                  <div class="my-gallery__item p-3 p-lg-4">
+                    <h3 class="h4 mb-3">О специалисте</h3>
+
+                    <div class="row g-2 mb-3">
+                      <div class="col-auto">
+                        <span class="chip">г. Москва</span>
+                      </div>
+                      <div class="col-auto">
+                        <span class="chip">Д/р: 30 янв 1986</span>
+                      </div>
+                      <div class="col-auto">
+                        <span class="chip">Консультант телефона доверия</span>
+                      </div>
+                    </div>
+
+                    <p><b>Помогу поверить в себя и научу себя слышать.</b></p>
+                    <p>
+                      Работаю с КПТСР, ПТСР, ГТР, депрессией, тревожными
+                      расстройствами, ОКР, БАР, фобиями, паническими атаками,
+                      нехимическими зависимостями. Смена профессии и поиск себя.
+                      Проблемы в семейных и рабочих отношениях. Выстраивание и
+                      отстаивание границ.
+                    </p>
+
+                    <h4 class="h5 mt-4">Образование и обучение</h4>
+                    <ul class="list-unstyled bullets">
+                      <li>ПП РГГУ по направлению «Психология личности»</li>
+                      <li>
+                        Базовый курс Ассоциации когнитивно-поведенческой
+                        психотерапии
+                      </li>
+                      <li>
+                        Продолжаю обучение: специалитет «Клиническая психология»
+                        и профпереподготовка по нейропсихологии
+                      </li>
+                    </ul>
+
+                    <h4 class="h5 mt-4">Профессиональные сообщества</h4>
+                    <ul class="list-unstyled bullets">
+                      <li>Консультативный член ОППЛ</li>
+                      <li>
+                        Член Ассоциации Когнитивно-Поведенческой психотерапии
+                        (АКПП)
+                      </li>
+                      <li class="a-hover">
+                        <a
+                          href="https://www.b17.ru/reshitova/"
+                          style="
+                            text-decoration: underline;
+                            text-underline-offset: 3px;
+                          "
+                        >
+                          Профиль на B17.ru
+                        </a>
+                      </li>
+                    </ul>
+                  </div>
+
+                  <!-- Форматы и стоимость под описанием -->
+                  <div class="my-gallery__item p-3 p-lg-4 mt-4 bg">
+                    <h4 class="mb-3">Форматы и стоимость</h4>
+                    <div class="price-card block-rounded-l">
+                      <div class="price-card__row">
+                        <div>Личный приём (Москва)</div>
+                        <div class="price">3 000 ₽</div>
+                      </div>
+                      <div class="price-card__row">
+                        <div>Онлайн-консультация</div>
+                        <div class="price">3 000 ₽</div>
+                      </div>
+                      <div class="text-muted small mt-2">
+                        * При очном приёме отдельно оплачивается стоимость
+                        кабинета.
+                      </div>
+                    </div>
+                    <div class="mt-3">
+                      <a
+                        class="hover-white hover-white-s"
+                        href="https://t.me/blackcrow_o"
+                        target="_blank"
+                        rel="noopener"
+                      >
+                        <em></em> Написать мне в Telegram
+                      </a>
+                      <a
+                        class="hover-white hover-white-s"
+                        href="https://wa.me/79684299277"
+                        target="_blank"
+                        rel="noopener"
+                      >
+                        <em></em> Написать мне в WhatsApp
+                      </a>
+                    </div>
+                  </div>
+                </div>
+                <!-- /right -->
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer py-4 text-center" role="contentinfo">
+      <small class="text-muted"
+        >© 2025. LWT. Плавные анимации, единый визуальный стиль.</small
+      >
+    </footer>
+
+
+ <script src="/js/bootstrap.bundle.min.js"></script>
+<script src="/js/particles.min.js"></script>
+   
+    <script>
+      (() => {
+        const prefersReduced = window.matchMedia(
+          "(prefers-reduced-motion: reduce)"
+        ).matches;
+
+    
+        (function () {
+          const isTouch =
+            "ontouchstart" in window || navigator.maxTouchPoints > 0;
+          if (!isTouch) document.documentElement.classList.add("no-touch");
+        })();
+
+
+        const setMouseVars = (e) => {
+          const el = e.currentTarget;
+          const r = el.getBoundingClientRect();
+          el.style.setProperty("--mx", e.clientX - r.left + "px");
+          el.style.setProperty("--my", e.clientY - r.top + "px");
+        };
+        function bindHover() {
+          document
+            .querySelectorAll(
+              ".hover-white, .hover-white-s, .social, .nav-tabs .nav-link, .btn-bottom, .portfolio-tab-btn, .youtube-embed"
+            )
+            .forEach((b) => b.addEventListener("mousemove", setMouseVars));
+        }
+
+        /* Переключение секций + скролл к блоку */
+        const secMain = document.getElementById("main");
+        const secPortfolio = document.getElementById("portfolio");
+        function switchSection(target, after) {
+          const from = target === "portfolio" ? secMain : secPortfolio;
+          const to = target === "portfolio" ? secPortfolio : secMain;
+          if (!from || !to || to === from) return;
+
+          from.classList.remove("active", "animate-in");
+          from.classList.add("animate-out");
+
+          to.classList.add("active");
+          void to.offsetWidth;
+          to.classList.add("animate-in");
+
+          const done = () => {
+            from.classList.remove("animate-out");
+            to.classList.remove("animate-in");
+            from.removeEventListener("transitionend", done);
+            if (typeof after === "function") after();
+          };
+          from.addEventListener("transitionend", done, { once: true });
+          if (prefersReduced) done();
+        }
+        function bindOpeners() {
+          document.querySelectorAll("[data-open]").forEach((el) => {
+            el.addEventListener("click", (e) => {
+              const target = el.getAttribute("data-open");
+              if (target === "portfolio" || target === "main") {
+                e.preventDefault();
+                const scrollToSel = el.getAttribute("data-scroll");
+                switchSection(target, () => {
+                  if (scrollToSel) {
+                    const t = document.querySelector(scrollToSel);
+                    if (t)
+                      t.scrollIntoView({ behavior: "smooth", block: "start" });
+                  }
+                  const nav = document.getElementById("navMain");
+                  if (
+                    nav &&
+                    nav.classList.contains("show") &&
+                    window.bootstrap
+                  ) {
+                    (
+                      bootstrap.Collapse.getInstance(nav) ||
+                      new bootstrap.Collapse(nav, { toggle: false })
+                    ).hide();
+                  }
+                });
+              }
+            });
+          });
+        }
+
+        /* Particles (как на главной) */
+        const PARTICLES_CONFIG = {
+          particles: {
+            number: { value: 80, density: { enable: true, value_area: 800 } },
+            color: { value: "#ffffff" },
+            shape: { type: "circle", stroke: { width: 0, color: "#000000" } },
+            opacity: { value: 0.5, random: false },
+            size: { value: 3, random: true },
+            line_linked: {
+              enable: true,
+              distance: 150,
+              color: "#ffffff",
+              opacity: 0.4,
+              width: 1,
+            },
+            move: {
+              enable: true,
+              speed: 3,
+              direction: "none",
+              straight: false,
+              out_mode: "out",
+              bounce: false,
+            },
+          },
+          interactivity: {
+            detect_on: "window",
+            events: {
+              onhover: { enable: true, mode: "repulse" },
+              onclick: { enable: true, mode: "push" },
+              resize: true,
+            },
+            modes: {
+              repulse: { distance: 100, duration: 0.4 },
+              push: { particles_nb: 4 },
+            },
+          },
+          retina_detect: true,
+        };
+        function initParticlesById(id) {
+          const host = document.getElementById(id);
+          if (!window.particlesJS || !host) return;
+          particlesJS(id, JSON.parse(JSON.stringify(PARTICLES_CONFIG)));
+          requestAnimationFrame(() => {
+            const cvs = host.querySelector("canvas.particles-js-canvas-el");
+            if (cvs) cvs.style.background = "transparent";
+          });
+        }
+        function initParticles() {
+          initParticlesById("particles-js");
+          initParticlesById("particles-portfolio");
+        }
+
+        /* ===== Lightbox  ===== */
+        (function () {
+          let GALLERY = [];
+          let INDEX = 0;
+
+          function ensureLightbox() {
+            let lb = document.querySelector(".lightbox");
+            if (!lb) {
+              lb = document.createElement("div");
+              lb.className = "lightbox";
+              lb.innerHTML = `
+                <button class="lightbox__close" aria-label="Закрыть"></button>
+                <div class="lightbox__stage">
+                  <span class="lightbox__zone lightbox__zone--left"  aria-hidden="true"></span>
+                  <span class="lightbox__zone lightbox__zone--right" aria-hidden="true"></span>
+                  <img class="lightbox__img" alt="" />
+                </div>
+                <button class="lightbox__nav lightbox__prev" aria-label="Предыдущая">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                       stroke-linecap="round" stroke-linejoin="round">
+                    <polyline points="15 18 9 12 15 6"></polyline>
+                  </svg>
+                </button>
+                <button class="lightbox__nav lightbox__next" aria-label="Следующая">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                       stroke-linecap="round" stroke-linejoin="round">
+                    <polyline points="9 18 15 12 9 6"></polyline>
+                  </svg>
+                </button>
+                <div class="lightbox__counter" aria-live="polite"></div>
+              `;
+              document.body.appendChild(lb);
+
+              lb.addEventListener("click", (e) => {
+                const bgClick = e.target === lb;
+                if (bgClick || e.target.classList.contains("lightbox__close"))
+                  closeLightbox();
+              });
+
+              // стрелки
+              lb.querySelector(".lightbox__prev").addEventListener(
+                "click",
+                (e) => {
+                  e.stopPropagation();
+                  step(-1);
+                }
+              );
+              lb.querySelector(".lightbox__next").addEventListener(
+                "click",
+                (e) => {
+                  e.stopPropagation();
+                  step(1);
+                }
+              );
+              // кликабельные зоны
+              lb.querySelector(".lightbox__zone--left").addEventListener(
+                "click",
+                (e) => {
+                  e.stopPropagation();
+                  step(-1);
+                }
+              );
+              lb.querySelector(".lightbox__zone--right").addEventListener(
+                "click",
+                (e) => {
+                  e.stopPropagation();
+                  step(1);
+                }
+              );
+
+              window.addEventListener("keydown", (e) => {
+                if (!lb.classList.contains("open")) return;
+                if (e.key === "Escape") closeLightbox();
+                if (e.key === "ArrowRight") step(1);
+                if (e.key === "ArrowLeft") step(-1);
+              });
+            }
+            return lb;
+          }
+
+          function closeLightbox() {
+            const lb = document.querySelector(".lightbox");
+            if (!lb) return;
+            lb.classList.remove("open");
+            const fr = lb.querySelector(".lightbox__frame");
+            if (fr) fr.remove();
+            const img = lb.querySelector(".lightbox__img");
+            if (img) {
+              img.removeAttribute("src");
+              img.style.display = "";
+            }
+            GALLERY = [];
+            INDEX = 0;
+          }
+
+          function renderCurrent() {
+            const lb = ensureLightbox();
+            const src = GALLERY[INDEX];
+            const isPdf = /\.pdf(\?|#|$)/i.test(src);
+
+            const img = lb.querySelector(".lightbox__img");
+            const stage = lb.querySelector(".lightbox__stage");
+            const prevFrame = lb.querySelector(".lightbox__frame");
+            if (prevFrame) prevFrame.remove();
+
+            if (isPdf) {
+              img.style.display = "none";
+              const frame = document.createElement("iframe");
+              frame.className = "lightbox__frame";
+              frame.src =
+                src +
+                (src.includes("#") || src.includes("?") ? "" : "#view=FitH");
+              stage.appendChild(frame);
+            } else {
+              img.style.display = "";
+              img.src = src;
+            }
+
+            lb.querySelector(".lightbox__counter").textContent =
+              INDEX + 1 + " / " + GALLERY.length;
+          }
+
+          function step(dir) {
+            if (!GALLERY.length) return;
+            INDEX = (INDEX + dir + GALLERY.length) % GALLERY.length;
+            renderCurrent();
+          }
+
+          function openLightboxFromAnchor(a) {
+
+            const pages = a.getAttribute("data-pages");
+            if (pages) {
+              try {
+                const arr = JSON.parse(pages);
+                if (Array.isArray(arr) && arr.length) {
+                  GALLERY = arr;
+                  INDEX = 0;
+                }
+              } catch {}
+            }
+  
+            if (!GALLERY || !GALLERY.length) {
+              const links = Array.from(
+                document.querySelectorAll("#eduDocs a.edu-card")
+              );
+              GALLERY = links.map((x) => x.getAttribute("href"));
+              INDEX = Math.max(0, links.indexOf(a));
+            }
+
+            ensureLightbox().classList.add("open");
+            renderCurrent();
+          }
+
+          function bindEduLightbox() {
+            document.querySelectorAll("#eduDocs a.edu-card").forEach((a) => {
+              a.addEventListener("click", (e) => {
+                e.preventDefault();
+                openLightboxFromAnchor(a);
+              });
+            });
+          }
+
+          // публичный init
+          window.__initLightboxDocs = bindEduLightbox;
+        })();
+
+        function bindEduToggle() {
+          const grid = document.getElementById("eduDocs");
+          const btn = document.getElementById("eduToggle");
+          if (!grid || !btn) return;
+          const cap = btn.querySelector(".caption");
+
+          const setState = (showAll) => {
+            grid.classList.toggle("is-collapsed", !showAll);
+            cap.textContent = showAll ? "Свернуть" : "Показать все";
+          };
+
+          setState(false);
+
+          btn.addEventListener("click", (e) => {
+            e.preventDefault();
+            const showAll = grid.classList.contains("is-collapsed");
+            setState(showAll);
+          });
+        }
+
+        /* init */
+        window.addEventListener("load", () => {
+          bindHover();
+          bindOpeners();
+          initParticles();
+          bindEduToggle();
+          window.__initLightboxDocs && window.__initLightboxDocs();
+        });
+      })();
+    </script>
+   
+
+  </body>
+</html>

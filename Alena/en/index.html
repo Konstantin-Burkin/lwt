@@ -1,0 +1,1688 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+ <head>
+  <meta charset="utf-8" />
+  <title>xSanta video editor — portfolio</title>
+
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+  <meta
+    name="viewport"
+    content="width=device-width, initial-scale=1, maximum-scale=1"
+  />
+
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-96x96.png" />
+
+  <!-- ============ PRELOAD  ============ -->
+  <link rel="preload" href="/css/bootstrap.min.css" as="style" />
+  <link rel="preload" href="/css/all.min.css" as="style" />
+
+  <link
+    rel="preload"
+    href="/webfonts/fa-brands-400.woff2"
+    as="font"
+    type="font/woff2"
+    crossorigin
+  />
+  <link
+    rel="preload"
+    href="/webfonts/fa-solid-900.woff2"
+    as="font"
+    type="font/woff2"
+    crossorigin
+  />
+  <link
+    rel="preload"
+    href="/webfonts/fa-regular-400.woff2"
+    as="font"
+    type="font/woff2"
+    crossorigin
+  />
+
+  <link
+    rel="preload"
+    href="/assets/img/portfolio-videoeditor.jpg"
+    as="image"
+    fetchpriority="high"
+  />
+
+  <link rel="stylesheet" href="/css/bootstrap.min.css" />
+  <link rel="stylesheet" href="/css/all.min.css" />
+  <link rel="stylesheet" href="/css/style.css" />
+
+  <meta name="color-scheme" content="dark light" />
+
+  <!-- ============ Yandex Metrika ============ -->
+  <script>
+    window.addEventListener("load", function () {
+      (function (m, e, t, r, i, k, a) {
+        m[i] =
+          m[i] ||
+          function () {
+            (m[i].a = m[i].a || []).push(arguments);
+          };
+        m[i].l = 1 * new Date();
+        k = e.createElement(t);
+        a = e.getElementsByTagName(t)[0];
+        k.async = 1;
+        k.src = r;
+        a.parentNode.insertBefore(k, a);
+      })(
+        window,
+        document,
+        "script",
+        "https://mc.yandex.ru/metrika/tag.js?id=105220135",
+        "ym"
+      );
+
+      ym(105220135, "init", {
+        ssr: true,
+        webvisor: true,
+        clickmap: true,
+        ecommerce: "dataLayer",
+        accurateTrackBounce: true,
+        trackLinks: true,
+      });
+    });
+  </script>
+
+  <noscript>
+    <div>
+      <img
+        src="https://mc.yandex.ru/watch/105220135"
+        style="position:absolute; left:-9999px;"
+        alt=""
+      />
+    </div>
+  </noscript>
+  <!-- ============ /Yandex Metrika ============ -->
+
+  <style>
+    .direct-video-link {
+      display: inline-block;
+      margin-top: 6px;
+      font-size: 12px;
+      line-height: 1.2;
+      color: rgba(255, 255, 255, 0.55);
+      text-decoration: underline;
+      text-underline-offset: 3px;
+      transition: color 0.2s ease;
+    }
+
+    .direct-video-link:hover {
+      color: #fff;
+    }
+
+    .shorts-thumb {
+      position: relative;
+    }
+
+    .shorts-direct-link {
+      position: absolute;
+      left: 10px;
+      bottom: 10px;
+      z-index: 20;
+      padding: 4px 7px;
+      font-size: 11px;
+      line-height: 1;
+      color: rgba(255, 255, 255, 0.8);
+      background: rgba(0, 0, 0, 0.55);
+      border-radius: 4px;
+      text-decoration: underline;
+      text-underline-offset: 2px;
+    }
+
+    .shorts-direct-link:hover {
+      color: #fff;
+      background: rgba(0, 0, 0, 0.8);
+    }
+  </style>
+</head>
+
+<body>
+  <a class="skip-link" href="#portfolio">Skip to portfolio</a>
+
+  <!-- Header -->
+  <header id="header" class="site-header" role="banner">
+    <nav class="navbar navbar-expand-lg" aria-label="Main navigation">
+      <div class="container-fluid px-4">
+        <!-- Logo -->
+        <a class="navbar-brand fw-bold" href="/" aria-current="page">
+          <img
+            loading="lazy"
+            class="header__logo-test"
+            src="/assets/img/логотип2.png"
+            alt="xSanta Logo"
+            height="40"
+          />
+        </a>
+
+        <!-- Social links (mobile) -->
+        <div
+          class="socials-mobile d-lg-none ms-auto d-flex align-items-center gap-3"
+        >
+          <a
+            href="https://www.instagram.com/xsantaedit/"
+            target="_blank"
+            rel="noopener"
+          >
+            <i class="fa-brands fa-instagram"></i>
+          </a>
+
+          <a href="https://t.me/xsanta" target="_blank" rel="noopener">
+            <i class="fa-brands fa-telegram"></i>
+          </a>
+
+          <div class="lang-switch" aria-label="Language switch">
+            <a href="#" class="lang-btn" data-lang="ru" aria-pressed="false">RU</a>
+            <span class="lang-sep"></span>
+            <a href="#" class="lang-btn" data-lang="en" aria-pressed="false">EN</a>
+          </div>
+        </div>
+
+        <!-- Menu (desktop) -->
+        <div class="collapse navbar-collapse d-none d-lg-flex" id="navMain">
+          <ul class="navbar-nav ms-lg-4 gap-lg-2">
+            <li class="nav-item">
+              <a class="nav-link" href="/index.html">Home</a>
+            </li>
+
+            <li class="nav-item">
+              <a class="nav-link" href="#portfolio" data-open="portfolio">
+                Portfolio
+              </a>
+            </li>
+
+            <li class="nav-item">
+              <a
+                class="hover-white hover-white-s"
+                href="https://t.me/demoreelalenqa"
+                target="_blank"
+                rel="noopener"
+              >
+                <em></em> Subscribe
+              </a>
+            </li>
+          </ul>
+
+          <!-- Social links on the right (desktop) -->
+          <div class="ms-auto d-flex align-items-center">
+            <div class="socials-desktop" aria-label="Social links">
+              <ul class="mb-0">
+                <li>
+                  <a
+                    href="https://www.instagram.com/xsantaedit/"
+                    target="_blank"
+                    rel="noopener"
+                  >
+                    <i class="fa-brands fa-instagram"></i>
+                  </a>
+                </li>
+
+                <li>
+                  <a
+                    href="https://t.me/xsanta"
+                    target="_blank"
+                    rel="noopener"
+                  >
+                    <i class="fa-brands fa-telegram"></i>
+                  </a>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <!--
+        <div class="lang-switch" aria-label="Language switch">
+          <a href="#" class="lang-btn" data-lang="ru" aria-pressed="false">RU</a>
+          <span class="lang-sep">/</span>
+          <a href="#" class="lang-btn" data-lang="en" aria-pressed="false">EN</a>
+        </div>
+        -->
+      </div>
+    </nav>
+  </header>
+
+  <main id="app" class="site-main" role="main">
+
+    <!-- ===== MAIN ===== -->
+    <section
+      id="main"
+      class="section hero active"
+      aria-label="Intro section"
+    >
+      <div id="particles-js" aria-hidden="true"></div>
+
+      <div class="container-fluid h-100">
+        <div class="row h-100 g-0">
+
+          <!-- Left block: 8 columns -->
+          <div class="col-12 col-lg-8 hero-left d-flex align-items-center">
+            <div class="hero-left__inner px-4 px-lg-5">
+
+              <span class="headline__subtitle">Let’s get acquainted</span>
+
+              <h1 class="title">
+                <span class="title-prefix">
+                  I’m Alena, I edit in DaVinci Resolve —
+                </span>
+                <br />
+                <span id="typed"></span>
+              </h1>
+
+              <!-- Typed.js strings -->
+              <div id="typed-strings" class="visually-hidden">
+                <p>podcasts</p>
+                <p>interviews</p>
+                <p>courses</p>
+                <p>reports</p>
+                <p>events</p>
+              </div>
+
+              <p class="lead">
+                I work on macOS. I pay close attention to authorship and verify
+                the information in your videos for factual accuracy and grammar.
+                It is important to me that your content is not only visually strong,
+                but also accurate. I use licensed materials.
+                <br />
+                I also work with HeyGen, ElevenLabs, Kling and other AI tools.
+                <br />
+                My subscriptions: Envato Elements, Artlist, Epidemic Sound,
+                GPT Pro, Suno Pro, Adobe Podcast, Perplexity Pro
+              </p>
+
+              <div class="intro__buttons actions">
+                <a
+                  class="hover-white hover-white-s"
+                  href="#portfolio"
+                  data-open="portfolio"
+                >
+                  <em></em> Portfolio
+                </a>
+
+                <a
+                  class="hover-white hover-white-s"
+                  href="https://t.me/xsanta"
+                  target="_blank"
+                  rel="noopener"
+                >
+                  <em></em> Contact me
+                </a>
+              </div>
+
+            </div>
+          </div>
+
+          <!-- Video on the right: 4 columns (hidden on mobile) -->
+          <aside class="col-12 col-lg-4 hero-right">
+            <div class="video-panel" aria-label="Video panel">
+              <img
+                class="video-panel__video"
+                src="/assets/img/portfolio-videoeditor.jpg"
+                alt="Video panel preview"
+                aria-hidden="true"
+              />
+            </div>
+          </aside>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== PORTFOLIO ===== -->
+    <section
+      id="portfolio"
+      class="section portfolio"
+      aria-labelledby="portfolio-heading"
+    >
+      <div id="particles-portfolio" aria-hidden="true"></div>
+
+      <div id="top" class="container tabs-wrap">
+
+        <!-- Top controls -->
+        <div class="inner__container">
+          <div class="container-fluid p-0">
+            <div class="row g-0">
+              <div class="col-12">
+                <div class="menudata__controls">
+                  <div class="controls__content">
+                    <div class="container-fluid p-0">
+                      <div class="row g-0 align-items-center">
+                        <div class="col-8">
+                          <a
+                            href="#0"
+                            id="portfolio-back"
+                            class="btn-back btn-round-mobile btn-home btn-light-mobile hover-white hover-white-s"
+                            data-open="main"
+                          >
+                            <em></em>
+                            <span class="btn-caption">Back</span>
+                          </a>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Heading -->
+        <header class="section-head text-center mb-4">
+          <h2 id="portfolio-heading" class="portfolio-title h1 fw-bold">
+            Portfolio
+          </h2>
+
+          <p>Please note: all videos are loaded from YouTube!</p>
+          <p class="text-muted"></p>
+        </header>
+
+        <!-- Tabs -->
+        <ul
+          class="nav nav-tabs portfolio-tabs mb-5"
+          id="portfolioTabs"
+          role="tablist"
+        >
+          <li class="nav-item" role="presentation">
+            <button
+              class="portfolio-tab-btn hover-white hover-white-s active"
+              data-tab="all"
+              aria-selected="true"
+            >
+              <em></em>All
+            </button>
+          </li>
+
+          <li class="nav-item" role="presentation">
+            <button
+              class="portfolio-tab-btn hover-white hover-white-s"
+              data-tab="podcast"
+            >
+              <em></em> Interviews
+            </button>
+          </li>
+
+          <li class="nav-item" role="presentation">
+            <button
+              class="portfolio-tab-btn hover-white hover-white-s"
+              data-tab="other"
+            >
+              <em></em>Other
+            </button>
+          </li>
+
+          <li class="nav-item" role="presentation">
+            <button
+              class="portfolio-tab-btn hover-white hover-white-s"
+              data-tab="reels"
+            >
+              <em></em>Reels
+            </button>
+          </li>
+
+          <!--
+          <li class="nav-item" role="presentation">
+            <button
+              class="portfolio-tab-btn hover-white hover-white-s"
+              data-tab="ai"
+            >
+              <em></em>AI content
+            </button>
+          </li>
+          -->
+
+          <li class="nav-item" role="presentation">
+            <button
+              class="portfolio-tab-btn hover-white hover-white-s"
+              data-tab="podcasts"
+            >
+              <em></em>Podcasts
+            </button>
+          </li>
+        </ul>
+
+        <!-- Tabs content -->
+        <div class="inner__container">
+          <div class="tab-content tabs-show-all" id="portfolioTabContent">
+
+            <!-- Podcast / Interview -->
+            <div class="tab-pane active" id="tab-podcast" role="tabpanel">
+              <div class="container-fluid px-2 px-md-3 px-lg-4 works__gallery">
+                <div class="row g-4 my-gallery">
+
+                  <!-- Lascala -->
+                  <figure class="col-12 col-md-6 col-lg-4 my-gallery__item">
+                    <div class="youtube-embed" data-id="wxK9oFclm0g">
+                      <img
+                        loading="lazy"
+                        src="/assets/img/editor/Lascala.jpg"
+                        class="my-gallery__image block-rounded-l"
+                        alt="Lascala"
+                      />
+
+                      <div class="play-overlay" aria-hidden="true"></div>
+
+                      <a
+                        href="https://www.youtube.com/watch?v=wxK9oFclm0g"
+                        target="_blank"
+                        rel="noopener"
+                      ></a>
+                    </div>
+
+                    <figcaption class="my-gallery__description block-rounded-l">
+                      <h4>Lascala</h4>
+                      <p>Interview with Anya Green</p>
+                    </figcaption>
+                  </figure>
+
+                  <!-- SLOT -->
+                  <figure class="col-12 col-md-6 col-lg-4 my-gallery__item">
+                    <div class="youtube-embed" data-id="UvOKVu1SEN8">
+                      <img
+                        loading="lazy"
+                        src="/assets/img/editor/slot.jpg"
+                        class="my-gallery__image block-rounded-l"
+                        alt="SLOT"
+                      />
+
+                      <div class="play-overlay" aria-hidden="true"></div>
+
+                      <a
+                        href="https://www.youtube.com/watch?v=UvOKVu1SEN8"
+                        target="_blank"
+                        rel="noopener"
+                      ></a>
+                    </div>
+
+                    <figcaption class="my-gallery__description block-rounded-l">
+                      <h4>SLOT</h4>
+                      <p>
+                        Interview with Daria Ravdina and Igor Lobanov (Cash)
+                      </p>
+                    </figcaption>
+                  </figure>
+
+                  <!-- Murakami -->
+                  <figure class="col-12 col-md-6 col-lg-4 my-gallery__item">
+                    <a
+                      class="links__image block-rounded-l"
+                      href="https://www.youtube.com/watch?v=pey8OXKQ3KA"
+                      target="_blank"
+                      rel="noopener"
+                    >
+                      <img
+                        loading="lazy"
+                        src="/assets/img/Мураками обложка.jpg"
+                        class="my-gallery__image"
+                        alt="Murakami podcast (VK)"
+                      />
+                    </a>
+
+                    <figcaption class="my-gallery__description block-rounded-l">
+                      <h4>Murakami</h4>
+                      <p>Interview with Dilyara Vagapova</p>
+                    </figcaption>
+                  </figure>
+
+                  <figure class="col-12 col-md-6 col-lg-4 my-gallery__item">
+                    <div class="youtube-embed" data-id="IP0_MJ4zvOI">
+                      <img
+                        loading="lazy"
+                        src="/assets/img/editor/pwa1.jpg"
+                        class="my-gallery__image block-rounded-l"
+                        alt="PWA podcast"
+                      />
+                    </div>
+
+                    <figcaption class="my-gallery__description block-rounded-l">
+                      <h4>PWA Partners</h4>
+                    </figcaption>
+                  </figure>
+
+                  <figure class="col-12 col-md-6 col-lg-4 my-gallery__item">
+                    <div class="youtube-embed" data-id="uAVpFoGIiTA">
+                      <img
+                        loading="lazy"
+                        src="/assets/img/editor/parket-dvor.jpg"
+                        class="my-gallery__image block-rounded-l"
+                        alt="Parketny Dvor podcast"
+                      />
+                    </div>
+
+                    <figcaption class="my-gallery__description block-rounded-l">
+                      <h4>Parketny Dvor</h4>
+                    </figcaption>
+                  </figure>
+
+                  <figure class="col-12 col-md-6 col-lg-4 my-gallery__item">
+                    <div
+                      class="youtube-embed"
+                      data-id="908r8UL6mbU"
+                      data-start="179"
+                    >
+                      <img
+                        loading="lazy"
+                        src="/assets/img/editor/pwa2.jpg"
+                        class="my-gallery__image block-rounded-l"
+                        alt="PWA"
+                      />
+                    </div>
+
+                    <figcaption class="my-gallery__description block-rounded-l">
+                      <h4>PWA Partners</h4>
+                    </figcaption>
+                  </figure>
+
+                  <figure class="col-12 col-md-6 col-lg-4 my-gallery__item">
+                    <div class="youtube-embed" data-id="clAMfNNXiLw">
+                      <img
+                        loading="lazy"
+                        src="/assets/img/editor/GA-12.jpg"
+                        class="my-gallery__image block-rounded-l"
+                        alt="Mountain of Ambition"
+                      />
+                    </div>
+
+                    <figcaption class="my-gallery__description block-rounded-l">
+                      <h4>Mountain of Ambition</h4>
+                    </figcaption>
+                  </figure>
+
+                  <figure class="col-12 col-md-6 col-lg-4 my-gallery__item">
+                    <div class="youtube-embed" data-id="MM2hB_3dLF8">
+                      <img
+                        loading="lazy"
+                        src="/assets/img/editor/ga2.jpg"
+                        class="my-gallery__image block-rounded-l"
+                        alt="Mountain of Ambition"
+                      />
+
+                      <div class="play-overlay" aria-hidden="true"></div>
+                    </div>
+
+                    <figcaption class="my-gallery__description block-rounded-l">
+                      <h4>Mountain of Ambition</h4>
+                    </figcaption>
+                  </figure>
+
+                  <figure class="col-12 col-md-6 col-lg-4 my-gallery__item">
+                    <div class="youtube-embed" data-id="G-HNWWxpKk0">
+                      <img
+                        loading="lazy"
+                        src="/assets/img/editor/ga3.jpg"
+                        class="my-gallery__image block-rounded-l"
+                        alt="Mountain of Ambition"
+                      />
+
+                      <div class="play-overlay" aria-hidden="true"></div>
+                    </div>
+
+                    <figcaption class="my-gallery__description block-rounded-l">
+                      <h4>Mountain of Ambition</h4>
+                    </figcaption>
+                  </figure>
+
+                </div>
+              </div>
+            </div>
+
+            <!-- Other -->
+            <div class="tab-pane" id="tab-other" role="tabpanel">
+              <div class="container-fluid px-2 px-md-3 px-lg-4 works__gallery">
+                <div class="row g-4 my-gallery">
+
+                  <figure class="col-12 col-md-6 col-lg-4 my-gallery__item">
+                    <div class="youtube-embed" data-id="igN8u1Bb5Qc">
+                      <img
+                        loading="lazy"
+                        src="/assets/img/editor/promo.jpg"
+                        class="my-gallery__image block-rounded-l"
+                        alt="Promo"
+                      />
+                    </div>
+
+                    <figcaption class="my-gallery__description block-rounded-l">
+                      <p>Promo</p>
+                    </figcaption>
+                  </figure>
+
+                  <figure class="col-12 col-md-6 col-lg-4 my-gallery__item">
+                    <div class="youtube-embed" data-id="Z6WZmoSHYOk">
+                      <img
+                        loading="lazy"
+                        src="/assets/img/editor/khs.jpg"
+                        class="my-gallery__image block-rounded-l"
+                        alt="KHS"
+                      />
+                    </div>
+
+                    <figcaption class="my-gallery__description block-rounded-l">
+                      <p>Created during KHS training. DaVinci Resolve</p>
+                    </figcaption>
+                  </figure>
+
+                  <figure class="col-12 col-md-6 col-lg-4 my-gallery__item">
+                    <div class="youtube-embed" data-id="7rCkV-87KkE">
+                      <img
+                        loading="lazy"
+                        src="/assets/img/editor/intro.jpg"
+                        class="my-gallery__image block-rounded-l"
+                        alt="Other — 7rCkV-87KkE"
+                      />
+                    </div>
+
+                    <figcaption class="my-gallery__description block-rounded-l">
+                      <p>Channel opener</p>
+                    </figcaption>
+                  </figure>
+
+                  <figure class="col-12 col-md-6 col-lg-4 my-gallery__item">
+                    <div class="youtube-embed" data-id="k2A4_YS4UYs">
+                      <img
+                        loading="lazy"
+                        src="/assets/img/editor/expert.jpg"
+                        class="my-gallery__image block-rounded-l"
+                        alt="Expert format — k2A4_YS4UYs"
+                      />
+                    </div>
+
+                    <figcaption class="my-gallery__description block-rounded-l">
+                      <p>Expert format</p>
+                    </figcaption>
+                  </figure>
+
+                  <figure class="col-12 col-md-6 col-lg-4 my-gallery__item">
+                    <div class="youtube-embed" data-id="MXr4jRRj8lk">
+                      <img
+                        loading="lazy"
+                        src="/assets/img/british.jpg"
+                        class="my-gallery__image block-rounded-l"
+                        alt="Other — MXr4jRRj8lk"
+                      />
+                    </div>
+
+                    <figcaption class="my-gallery__description block-rounded-l">
+                      <p>Test project for a sports channel. DaVinci Resolve</p>
+                    </figcaption>
+                  </figure>
+
+                  <figure class="col-12 col-md-6 col-lg-4 my-gallery__item">
+                    <div class="youtube-embed" data-id="t2H58OgpQyU">
+                      <img
+                        loading="lazy"
+                        src="/assets/img/editor/conflict.png"
+                        class="my-gallery__image block-rounded-l"
+                        alt="Chile video — t2H58OgpQyU"
+                      />
+                    </div>
+
+                    <figcaption class="my-gallery__description block-rounded-l">
+                      <p>
+                        Chile Kids <br />
+                        The safest country in the world in case of war — you wouldn’t expect it
+                      </p>
+                    </figcaption>
+                  </figure>
+
+                  <figure class="col-12 col-md-6 col-lg-4 my-gallery__item">
+                    <div class="youtube-embed" data-id="WJRQMBOXrLo">
+                      <img
+                        loading="lazy"
+                        src="/assets/img/editor/location.png"
+                        class="my-gallery__image block-rounded-l"
+                        alt="Chile video — WJRQMBOXrLo"
+                      />
+                    </div>
+
+                    <figcaption class="my-gallery__description block-rounded-l">
+                      <p>
+                        Chile Kids <br />
+                        We lived in Chile for 3 years. Here’s where it’s best to live in Santiago
+                      </p>
+                    </figcaption>
+                  </figure>
+
+                  <figure class="col-12 col-md-6 col-lg-4 my-gallery__item">
+                    <div class="youtube-embed" data-id="jM9RobV_RzI">
+                      <img
+                        loading="lazy"
+                        src="/assets/img/editor/passport-Chile.png"
+                        class="my-gallery__image block-rounded-l"
+                        alt="Chile video — jM9RobV_RzI"
+                      />
+                    </div>
+
+                    <figcaption class="my-gallery__description block-rounded-l">
+                      <p>
+                        Chile Kids <br />
+                        Chilean passport: your ticket to 161 countries visa-free. Step-by-step guide
+                      </p>
+                    </figcaption>
+                  </figure>
+
+                  <figure class="col-12 col-md-6 col-lg-4 my-gallery__item">
+                    <div class="youtube-embed" data-id="hyaMgtsLk7M">
+                      <img
+                        loading="lazy"
+                        src="/assets/img/editor/pmj.png"
+                        class="my-gallery__image block-rounded-l"
+                        alt="Chile video — hyaMgtsLk7M"
+                      />
+                    </div>
+
+                    <figcaption class="my-gallery__description block-rounded-l">
+                      <p>
+                        Waveris <br />
+                        Permanent residency in Panama through real estate investment: step-by-step guide
+                      </p>
+                    </figcaption>
+                  </figure>
+
+                  <figure class="col-12 col-md-6 col-lg-4 my-gallery__item">
+                    <div class="youtube-embed" data-id="kUd0hpsg7y0">
+                      <img
+                        loading="lazy"
+                        src="/assets/img/editor/Chile1_en.jpg"
+                        class="my-gallery__image block-rounded-l"
+                        alt="Chile video EN — kUd0hpsg7y0"
+                      />
+                    </div>
+
+                    <figcaption class="my-gallery__description block-rounded-l">
+                      <p>Chile Kids EN - HeyGen</p>
+                    </figcaption>
+                  </figure>
+
+                  <figure class="col-12 col-md-6 col-lg-4 my-gallery__item">
+                    <div class="youtube-embed" data-id="Vl5jDBar6xI">
+                      <img
+                        loading="lazy"
+                        src="/assets/img/editor/Chile1_rus.jpg"
+                        class="my-gallery__image block-rounded-l"
+                        alt="Chile video RU — Vl5jDBar6xI"
+                      />
+                    </div>
+
+                    <figcaption class="my-gallery__description block-rounded-l">
+                      <p>Chile Kids</p>
+                    </figcaption>
+                  </figure>
+
+                  <figure class="col-12 col-md-6 col-lg-4 my-gallery__item">
+                    <div class="youtube-embed" data-id="MfLe5NTd1B4">
+                      <img
+                        loading="lazy"
+                        src="/assets/img/editor/footbol.jpg"
+                        class="my-gallery__image block-rounded-l"
+                        alt="Footbol"
+                      />
+                    </div>
+
+                    <figcaption class="my-gallery__description block-rounded-l">
+                      <p>Reportage. Dynamic editing. DaVinci Resolve</p>
+                    </figcaption>
+                  </figure>
+
+                  <figure class="col-12 col-md-6 col-lg-4 my-gallery__item">
+                    <div class="youtube-embed" data-id="XJm5VzMFvi0">
+                      <img
+                        loading="lazy"
+                        src="/assets/img/editor/bikers.jpg"
+                        class="my-gallery__image block-rounded-l"
+                        alt="Bikers"
+                      />
+                    </div>
+
+                    <figcaption class="my-gallery__description block-rounded-l">
+                      <p>Created during Premiere Pro training</p>
+                    </figcaption>
+                  </figure>
+
+                  <figure class="col-12 col-md-6 col-lg-4 my-gallery__item">
+                    <div class="youtube-embed" data-id="xTC0e8He3E8">
+                      <img
+                        loading="lazy"
+                        src="/assets/img/Дом.jpg"
+                        class="my-gallery__image block-rounded-l"
+                        alt="Other #8"
+                      />
+                    </div>
+
+                    <figcaption class="my-gallery__description block-rounded-l">
+                      <p>Construction progress overview. DaVinci Resolve</p>
+                    </figcaption>
+                  </figure>
+
+                  <figure class="col-12 col-md-6 col-lg-4 my-gallery__item">
+                    <div class="youtube-embed" data-id="utBEU-Xq--o">
+                      <img
+                        loading="lazy"
+                        src="/assets/img/editor/yacht.jpg"
+                        class="my-gallery__image block-rounded-l"
+                        alt="Birthday on a yacht"
+                      />
+                    </div>
+
+                    <figcaption class="my-gallery__description block-rounded-l">
+                      <p>Birthday event. DaVinci Resolve.</p>
+                    </figcaption>
+                  </figure>
+
+                  <figure class="col-12 col-md-6 col-lg-4 my-gallery__item">
+                    <div class="youtube-embed" data-id="ZkIwGniBA98">
+                      <img
+                        loading="lazy"
+                        src="/assets/img/Beg.jpg"
+                        class="my-gallery__image block-rounded-l"
+                        alt="Other #4"
+                      />
+                    </div>
+
+                    <figcaption class="my-gallery__description block-rounded-l">
+                      <p>Test project. Marathon. DaVinci Resolve</p>
+                    </figcaption>
+                  </figure>
+
+                  <figure class="col-12 col-md-6 col-lg-4 my-gallery__item">
+                    <div class="youtube-embed" data-id="AxzJowX_5d8">
+                      <img
+                        loading="lazy"
+                        src="/assets/img/Sophi Cuper.jpg"
+                        class="my-gallery__image block-rounded-l"
+                        alt="Other #11"
+                      />
+                    </div>
+
+                    <figcaption class="my-gallery__description block-rounded-l">
+                      <p>Test project for a blogger. DaVinci Resolve</p>
+                    </figcaption>
+                  </figure>
+
+                  <figure class="col-12 col-md-6 col-lg-4 my-gallery__item">
+                    <div class="youtube-embed" data-id="xrNsOeLmMMU">
+                      <img
+                        loading="lazy"
+                        src="/assets/img/deti.jpg"
+                        class="my-gallery__image block-rounded-l"
+                        alt="Other #3"
+                      />
+                    </div>
+
+                    <figcaption class="my-gallery__description block-rounded-l">
+                      <p>
+                        Test project for a children’s channel. Fast-paced editing.
+                        DaVinci Resolve
+                      </p>
+                    </figcaption>
+                  </figure>
+
+                  <figure class="col-12 col-md-6 col-lg-4 my-gallery__item">
+                    <div class="youtube-embed" data-id="3RYR2H2XfTs">
+                      <img
+                        loading="lazy"
+                        src="/assets/img/editor/after-gora.jpg"
+                        class="my-gallery__image block-rounded-l"
+                        alt="After Effects"
+                      />
+                    </div>
+
+                    <figcaption class="my-gallery__description block-rounded-l">
+                      <p>Created during After Effects training</p>
+                    </figcaption>
+                  </figure>
+
+                  <figure class="col-12 col-md-6 col-lg-4 my-gallery__item">
+                    <div class="youtube-embed" data-id="CfaDPgZhDcU">
+                      <img
+                        loading="lazy"
+                        src="/assets/img/editor/fitnes.jpg"
+                        class="my-gallery__image block-rounded-l"
+                        alt="Fitness"
+                      />
+                    </div>
+
+                    <figcaption class="my-gallery__description block-rounded-l">
+                      <p>Test project. Fitness video with a progress bar. Premiere Pro</p>
+                    </figcaption>
+                  </figure>
+
+                </div>
+              </div>
+            </div>
+
+            <!-- Reels -->
+            <div class="tab-pane" id="tab-reels" role="tabpanel">
+              <div class="container-fluid px-2 px-md-3 px-lg-4 works__gallery">
+                <div class="shorts-grid">
+
+                  <!-- LASCALA -->
+
+                  <figure class="shorts-card" data-id="B_VJjFwmjd0">
+                    <div class="shorts-thumb">
+                      <img
+                        loading="lazy"
+                        src="/assets/img/editor/backstage-Lascala.png"
+                        class="my-gallery__image block-rounded-l"
+                        alt="Lascala backstage"
+                      />
+                      <div class="shorts-play"></div>
+                    </div>
+
+                    <figcaption class="shorts-caption">
+                      <h4>Lascala Reel 1</h4>
+                      <p>Backstage</p>
+                    </figcaption>
+                  </figure>
+
+                  <figure class="shorts-card" data-id="Do0W33XWm34">
+                    <div class="shorts-thumb">
+                      <img
+                        loading="lazy"
+                        src="/assets/img/editor/lascala1.jpg"
+                        class="my-gallery__image block-rounded-l"
+                        alt="Lascala reel"
+                      />
+                      <div class="shorts-play"></div>
+                    </div>
+
+                    <figcaption class="shorts-caption">
+                      <h4>Reel #2</h4>
+                      <p>Episode teaser</p>
+                    </figcaption>
+                  </figure>
+
+                  <!--
+                  <figure class="shorts-card" data-id="KVDRAQ6ZDwY">
+                    <div class="shorts-thumb">
+                      <img
+                        loading="lazy"
+                        src="/assets/img/editor/lascala2.jpg"
+                        class="my-gallery__image block-rounded-l"
+                        alt="Lascala reel"
+                      />
+                      <div class="shorts-play"></div>
+                    </div>
+
+                    <figcaption class="shorts-caption">
+                      <h4>Reel #2</h4>
+                      <p>Fast-paced dynamic editing.</p>
+                    </figcaption>
+                  </figure>
+                  -->
+
+                  <figure class="shorts-card" data-id="uCogKr4xdSE">
+                    <div class="shorts-thumb">
+                      <img
+                        loading="lazy"
+                        src="/assets/img/editor/lascala3.jpg"
+                        class="my-gallery__image block-rounded-l"
+                        alt="Lascala reel"
+                      />
+                      <div class="shorts-play"></div>
+                    </div>
+
+                    <figcaption class="shorts-caption"></figcaption>
+                  </figure>
+
+                  <!-- Instagram -->
+
+                  <figure class="shorts-card">
+                    <a
+                      href="https://www.instagram.com/p/DQ4X3COjNgY/"
+                      target="_blank"
+                      rel="noopener"
+                    >
+                      <div class="shorts-thumb">
+                        <img
+                          loading="lazy"
+                          src="/assets/img/omon.jpg"
+                          alt="Lascala Instagram reel"
+                        />
+                        <div class="shorts-play"></div>
+                      </div>
+                    </a>
+
+                    <figcaption class="shorts-caption">
+                      <h4>Reel #4</h4>
+                      <p>Instagram reel with Lascala.</p>
+                    </figcaption>
+                  </figure>
+
+                  <script async src="//www.instagram.com/embed.js"></script>
+
+                  <!-- SLOT -->
+
+                  <figure class="shorts-card" data-id="y45qFOPw4Vo">
+                    <div class="shorts-thumb">
+                      <img
+                        loading="lazy"
+                        src="/assets/img/editor/slot6.jpg"
+                        class="my-gallery__image block-rounded-l"
+                        alt="SLOT reel"
+                      />
+                      <div class="shorts-play"></div>
+                    </div>
+
+                    <figcaption class="shorts-caption">
+                      <h4>SLOT Reel #1</h4>
+                      <p>Backstage SLOT</p>
+                    </figcaption>
+                  </figure>
+
+                  <figure class="shorts-card" data-id="Ap2oFrjpVYw">
+                    <div class="shorts-thumb">
+                      <img
+                        loading="lazy"
+                        src="/assets/img/editor/slot5.jpg"
+                        class="my-gallery__image block-rounded-l"
+                        alt="SLOT reel"
+                      />
+                      <div class="shorts-play"></div>
+                    </div>
+
+                    <figcaption class="shorts-caption">
+                      <h4>SLOT Teaser</h4>
+                      <p>SLOT teaser</p>
+                    </figcaption>
+                  </figure>
+
+                  <!--
+                  <figure class="shorts-card" data-id="donZ71XBs5I">
+                    <div class="shorts-thumb">
+                      <img
+                        loading="lazy"
+                        src="/assets/img/editor/slot1.jpg"
+                        class="my-gallery__image block-rounded-l"
+                        alt="SLOT reel"
+                      />
+                      <div class="shorts-play"></div>
+                    </div>
+
+                    <figcaption class="shorts-caption">
+                      <h4>Reel #7</h4>
+                      <p>New SLOT album</p>
+                    </figcaption>
+                  </figure>
+                  -->
+
+                  <!--
+                  <figure class="shorts-card" data-id="ouwBx9RgldA">
+                    <div class="shorts-thumb">
+                      <img
+                        loading="lazy"
+                        src="/assets/img/editor/slot2.jpg"
+                        class="my-gallery__image block-rounded-l"
+                        alt="SLOT reel"
+                      />
+                      <div class="shorts-play"></div>
+                    </div>
+
+                    <figcaption class="shorts-caption">
+                      <h4>Reel #8</h4>
+                      <p>Daria Ravdina’s first band.</p>
+                    </figcaption>
+                  </figure>
+                  -->
+
+                  <figure class="shorts-card" data-id="3bOXXtVf368">
+                    <div class="shorts-thumb">
+                      <img
+                        loading="lazy"
+                        src="/assets/img/editor/slot3.jpg"
+                        class="my-gallery__image block-rounded-l"
+                        alt="SLOT reel"
+                      />
+                      <div class="shorts-play"></div>
+                    </div>
+
+                    <figcaption class="shorts-caption">
+                      <h4>Reel #9</h4>
+                      <p>Mystical story</p>
+                    </figcaption>
+                  </figure>
+
+                  <figure class="shorts-card" data-id="ws68M1p4kiQ">
+                    <div class="shorts-thumb">
+                      <img
+                        loading="lazy"
+                        src="/assets/img/editor/slot4.jpg"
+                        class="my-gallery__image block-rounded-l"
+                        alt="SLOT reel"
+                      />
+                      <div class="shorts-play"></div>
+                    </div>
+
+                    <figcaption class="shorts-caption">
+                      <h4>Reel #10</h4>
+                      <p>New voice of SLOT</p>
+                    </figcaption>
+                  </figure>
+
+                  <!-- Murakami -->
+
+                  <figure class="shorts-card" data-id="dWvsETjKKB0">
+                    <div class="shorts-thumb">
+                      <img
+                        loading="lazy"
+                        src="/assets/img/editor/tiser-Murakami.png"
+                        class="my-gallery__image block-rounded-l"
+                        alt="Murakami teaser"
+                      />
+                      <div class="shorts-play"></div>
+                    </div>
+
+                    <figcaption class="shorts-caption">
+                      <h4>Murakami interview teaser</h4>
+                      <p>Murakami interview teaser</p>
+                    </figcaption>
+                  </figure>
+
+                  <figure class="shorts-card" data-id="j5cpWe_4HoE">
+                    <div class="shorts-thumb">
+                      <img
+                        loading="lazy"
+                        src="/assets/img/editor/murakami1.jpg"
+                        class="my-gallery__image block-rounded-l"
+                        alt="Murakami reel"
+                      />
+                      <div class="shorts-play"></div>
+                    </div>
+
+                    <figcaption class="shorts-caption">
+                      <h4>Reel #1</h4>
+                      <p>Who can you trust with your children?</p>
+                    </figcaption>
+                  </figure>
+
+                  <!--
+                  <figure class="shorts-card" data-id="6G552ioigvg">
+                    <div class="shorts-thumb">
+                      <img
+                        loading="lazy"
+                        src="/assets/img/editor/murakami2.jpg"
+                        class="my-gallery__image block-rounded-l"
+                        alt="Murakami reel"
+                      />
+                      <div class="shorts-play"></div>
+                    </div>
+
+                    <figcaption class="shorts-caption">
+                      <h4>Reel #2</h4>
+                      <p>Quick-fire questions about the girls</p>
+                    </figcaption>
+                  </figure>
+                  -->
+
+                  <figure class="shorts-card" data-id="YhuhH9ItPno">
+                    <div class="shorts-thumb">
+                      <img
+                        loading="lazy"
+                        src="/assets/img/editor/murakami3.jpg"
+                        class="my-gallery__image block-rounded-l"
+                        alt="Murakami reel"
+                      />
+                      <div class="shorts-play"></div>
+                    </div>
+
+                    <figcaption class="shorts-caption">
+                      <h4>Reel #3</h4>
+                      <p>We’re SHOCKED</p>
+                    </figcaption>
+                  </figure>
+
+                  <!--
+                  <figure class="shorts-card" data-id="0gUMMl_U03o">
+                    <div class="shorts-thumb">
+                      <img
+                        loading="lazy"
+                        src="/assets/img/editor/murakami4.jpg"
+                        class="my-gallery__image block-rounded-l"
+                        alt="Murakami reel"
+                      />
+                      <div class="shorts-play"></div>
+                    </div>
+
+                    <figcaption class="shorts-caption">
+                      <h4>Reel #4</h4>
+                      <p>We were going to break up</p>
+                    </figcaption>
+                  </figure>
+                  -->
+
+                  <!--
+                  <figure class="shorts-card" data-id="JaciEAMlV_0">
+                    <div class="shorts-thumb">
+                      <img
+                        loading="lazy"
+                        src="/assets/img/editor/murakami5.jpg"
+                        class="my-gallery__image block-rounded-l"
+                        alt="Murakami reel"
+                      />
+                      <div class="shorts-play"></div>
+                    </div>
+
+                    <figcaption class="shorts-caption">
+                      <h4>Reel #5</h4>
+                      <p>Men over the years.</p>
+                    </figcaption>
+                  </figure>
+                  -->
+
+                  <figure class="shorts-card" data-id="P8P9msfQ4NI">
+                    <div class="shorts-thumb">
+                      <img
+                        loading="lazy"
+                        src="/assets/img/editor/murakami6.jpg"
+                        class="my-gallery__image block-rounded-l"
+                        alt="Murakami reel"
+                      />
+                      <div class="shorts-play"></div>
+                    </div>
+
+                    <figcaption class="shorts-caption">
+                      <h4>Reel #6</h4>
+                      <p>No personal life</p>
+                    </figcaption>
+                  </figure>
+
+                  <figure class="shorts-card" data-id="ha39qOM-wFk">
+                    <div class="shorts-thumb">
+                      <img
+                        loading="lazy"
+                        src="/assets/img/editor/reels-pres.jpg"
+                        class="my-gallery__image block-rounded-l"
+                        alt="Test presentation reel"
+                      />
+                      <div class="shorts-play"></div>
+                    </div>
+
+                    <figcaption class="shorts-caption">
+                      <h4>Reel #P</h4>
+                      <p>Test presentation reel. Premiere Pro</p>
+                    </figcaption>
+                  </figure>
+
+                  <!-- AI Avatars / Waveris -->
+
+                  <figure class="shorts-card">
+                    <a
+                      href="https://www.instagram.com/waveris.co/reel/DV31D4kCBt7/"
+                      target="_blank"
+                      rel="noopener"
+                    >
+                      <div class="shorts-thumb">
+                        <img
+                          loading="lazy"
+                          src="/assets/img/editor/TheNorthFace.png"
+                          class="my-gallery__image block-rounded-l"
+                          alt="The North Face"
+                        />
+                        <div class="shorts-play"></div>
+                      </div>
+                    </a>
+
+                    <figcaption class="shorts-caption">
+                      <h4>HeyGen AI avatar</h4>
+                      <p>The North Face</p>
+                    </figcaption>
+                  </figure>
+
+                  <figure class="shorts-card">
+                    <a
+                      href="https://www.instagram.com/waveris.co/reel/DWYido8CEcI/"
+                      target="_blank"
+                      rel="noopener"
+                    >
+                      <div class="shorts-thumb">
+                        <img
+                          loading="lazy"
+                          src="/assets/img/editor/Shakira-Uruguay.png"
+                          class="my-gallery__image block-rounded-l"
+                          alt="Shakira Uruguay"
+                        />
+                        <div class="shorts-play"></div>
+                      </div>
+                    </a>
+
+                    <figcaption class="shorts-caption">
+                      <h4>HeyGen AI avatar</h4>
+                      <p>Shakira Uruguay</p>
+                    </figcaption>
+                  </figure>
+
+                  <figure class="shorts-card">
+                    <a
+                      href="https://www.instagram.com/waveris.co/reel/DWRUgCOiM-a/"
+                      target="_blank"
+                      rel="noopener"
+                    >
+                      <div class="shorts-thumb">
+                        <img
+                          loading="lazy"
+                          src="/assets/img/editor/PedroPascal-Chilie.png"
+                          class="my-gallery__image block-rounded-l"
+                          alt="Pedro Pascal Chile"
+                        />
+                        <div class="shorts-play"></div>
+                      </div>
+                    </a>
+
+                    <figcaption class="shorts-caption">
+                      <h4>HeyGen AI avatar</h4>
+                      <p>Pedro Pascal Chile</p>
+                    </figcaption>
+                  </figure>
+
+                  <figure class="shorts-card">
+                    <a
+                      href="https://www.instagram.com/p/DV1Z6hkiDaC/"
+                      target="_blank"
+                      rel="noopener"
+                    >
+                      <div class="shorts-thumb">
+                        <img
+                          loading="lazy"
+                          src="/assets/img/editor/Pavel-Durov.png"
+                          class="my-gallery__image block-rounded-l"
+                          alt="Pavel Durov"
+                        />
+                        <div class="shorts-play"></div>
+                      </div>
+                    </a>
+
+                    <figcaption class="shorts-caption">
+                      <h4>HeyGen AI avatar</h4>
+                      <p>Pavel Durov</p>
+                    </figcaption>
+                  </figure>
+
+                  <!-- Chile Shorts -->
+
+                  <figure class="shorts-card" data-id="U6WoZMkyYg0">
+                    <div class="shorts-thumb">
+                      <img
+                        loading="lazy"
+                        src="/assets/img/editor/real-estate.png"
+                        class="my-gallery__image block-rounded-l"
+                        alt="Chile Shorts 1"
+                      />
+                      <div class="shorts-play"></div>
+                    </div>
+
+                    <figcaption class="shorts-caption">
+                      <h4>Chile Shorts</h4>
+                      <p>Where to buy property in Chile</p>
+                    </figcaption>
+                  </figure>
+
+                  <figure class="shorts-card" data-id="gvnTTdkmmQg">
+                    <div class="shorts-thumb">
+                      <img
+                        loading="lazy"
+                        src="/assets/img/editor/safety-Chile.png"
+                        class="my-gallery__image block-rounded-l"
+                        alt="Chile Shorts 2"
+                      />
+                      <div class="shorts-play"></div>
+                    </div>
+
+                    <figcaption class="shorts-caption">
+                      <h4>Chile Shorts</h4>
+                      <p>Why Chile is one of the safest countries</p>
+                    </figcaption>
+                  </figure>
+
+                  <figure class="shorts-card" data-id="bsBMbL929Pg">
+                    <div class="shorts-thumb">
+                      <img
+                        loading="lazy"
+                        src="/assets/img/editor/Chile-chill.png"
+                        class="my-gallery__image block-rounded-l"
+                        alt="Chile Shorts 3"
+                      />
+                      <div class="shorts-play"></div>
+                    </div>
+
+                    <figcaption class="shorts-caption">
+                      <h4>Chile Shorts</h4>
+                      <p>Best places to travel in Chile</p>
+                    </figcaption>
+                  </figure>
+
+                  <figure class="shorts-card" data-id="IlXkAyO1tEs">
+                    <div class="shorts-thumb">
+                      <img
+                        loading="lazy"
+                        src="/assets/img/editor/3years.png"
+                        class="my-gallery__image block-rounded-l"
+                        alt="Chile Shorts 4"
+                      />
+                      <div class="shorts-play"></div>
+                    </div>
+
+                    <figcaption class="shorts-caption">
+                      <h4>Chile Shorts</h4>
+                      <p>We lived in Chile with our family for 3 years</p>
+                    </figcaption>
+                  </figure>
+
+                </div>
+              </div>
+            </div>
+
+            <!-- ===== PODCASTS ===== -->
+            <div class="tab-pane" id="tab-podcasts" role="tabpanel">
+              <div class="container-fluid px-2 px-md-3 px-lg-4 works__gallery">
+                <div class="row g-4 my-gallery" id="grid-podcasts">
+
+                  <figure class="col-12 col-md-6 col-lg-4 my-gallery__item">
+                    <a
+                      class="links__image block-rounded-l"
+                      href="https://gorapodcast.mave.digital/"
+                      target="_blank"
+                      rel="noopener"
+                    >
+                      <img
+                        loading="lazy"
+                        src="/assets/img/gora.png"
+                        class="my-gallery__image block-rounded-l"
+                        alt="Gora Podcast"
+                      />
+                    </a>
+
+                    <figcaption class="my-gallery__description block-rounded-l">
+                      <h4>Mountain of Ambition Podcast</h4>
+                      <p>A podcast about how to build a career 🎙️</p>
+                    </figcaption>
+                  </figure>
+
+                  <figure class="col-12 col-md-6 col-lg-4 my-gallery__item">
+                    <a
+                      class="links__image block-rounded-l"
+                      href="https://verybadphoto.mave.digital/"
+                      target="_blank"
+                      rel="noopener"
+                    >
+                      <img
+                        loading="lazy"
+                        src="/assets/img/opf.jpg"
+                        class="my-gallery__image block-rounded-l"
+                        alt="Very Bad Photo Podcast"
+                      />
+                    </a>
+
+                    <figcaption class="my-gallery__description block-rounded-l">
+                      <h4>Very Bad Photographer</h4>
+                      <p>A podcast featuring artists 🎧</p>
+                    </figcaption>
+                  </figure>
+
+                </div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer py-4 text-center" role="contentinfo">
+    <small class="text-muted"></small>
+
+    <a href="#top" id="top" class="to-top link-s" aria-label="Back to top">
+      <svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true">
+        <path
+          d="M5.7,9.7c.4,.4,1,.4,1.4,0L11,5.8V21a1,1,0,0,0,2,0V5.8l3.9,3.9c.4,.4,1,.4,1.4,0s.4-1,0-1.4l-5.6-5.6c-.4-.4-1-.4-1.4,0L5.7,8.3a1,1,0,0,0,0,1.4Z"
+        />
+      </svg>
+    </a>
+  </footer>
+
+  <!-- Vendor -->
+  <script defer src="/js/bootstrap.bundle.min.js"></script>
+  <!-- <script defer src="/js/particles.min.js"></script> -->
+  <script defer src="/js/typed.umd.js"></script>
+  <script defer src="/js/script.js"></script>
+
+  <!-- Fallback -->
+  <script>
+    document.addEventListener("DOMContentLoaded", function () {
+      var buttons = document.querySelectorAll('a[data-open="portfolio"]');
+
+      buttons.forEach(function (btn) {
+        btn.addEventListener(
+          "click",
+          function () {
+            var sec = document.getElementById("portfolio");
+            if (!sec) return;
+
+            if (!sec.classList.contains("active")) {
+              if (location.hash !== "#portfolio") {
+                location.hash = "#portfolio";
+              }
+            }
+          },
+          { passive: true }
+        );
+      });
+    });
+  </script>
+
+  <script>
+    document.addEventListener("DOMContentLoaded", function () {
+
+      document.querySelectorAll("figure").forEach(function (figure) {
+
+        let url = null;
+
+        const youtube = figure.querySelector(".youtube-embed[data-id]");
+
+        if (youtube) {
+          const id = youtube.dataset.id;
+          const start = youtube.dataset.start;
+
+          url = "https://www.youtube.com/watch?v=" + id;
+
+          if (start) {
+            url += "&t=" + start + "s";
+          }
+        }
+
+        if (
+          figure.classList.contains("shorts-card") &&
+          figure.dataset.id
+        ) {
+          const id = figure.dataset.id;
+          const start = figure.dataset.start;
+
+          url = "https://www.youtube.com/watch?v=" + id;
+
+          if (start) {
+            url += "&t=" + start + "s";
+          }
+        }
+
+        if (
+          figure.classList.contains("shorts-card") &&
+          !figure.dataset.id
+        ) {
+          const instagramLink = figure.querySelector(
+            'a[href*="instagram.com"]'
+          );
+
+          if (instagramLink) {
+            url = instagramLink.href;
+          }
+        }
+
+        if (!url) return;
+
+        let caption = figure.querySelector("figcaption");
+
+        if (!caption) {
+          caption = document.createElement("figcaption");
+          caption.className = "shorts-caption";
+          figure.appendChild(caption);
+        }
+
+        if (caption.querySelector(".direct-video-link")) return;
+
+        const link = document.createElement("a");
+
+        link.className = "direct-video-link";
+        link.href = url;
+        link.target = "_blank";
+        link.rel = "noopener noreferrer";
+        link.textContent = "direct link";
+
+        link.addEventListener("click", function (event) {
+          event.stopPropagation();
+        });
+
+        caption.appendChild(link);
+      });
+
+    });
+
+    document.addEventListener("DOMContentLoaded", function () {
+
+      document
+        .querySelectorAll(".shorts-card[data-id]")
+        .forEach(function (card) {
+
+          const id = card.dataset.id;
+          if (!id) return;
+
+          const thumb = card.querySelector(".shorts-thumb");
+          if (!thumb) return;
+
+          if (thumb.querySelector(".shorts-direct-link")) return;
+
+          let url = "https://www.youtube.com/watch?v=" + id;
+
+          if (card.dataset.start) {
+            url += "&t=" + card.dataset.start + "s";
+          }
+
+          const link = document.createElement("a");
+
+          link.className = "shorts-direct-link";
+          link.href = url;
+          link.target = "_blank";
+          link.rel = "noopener noreferrer";
+          link.textContent = "direct link";
+
+          link.addEventListener("click", function (event) {
+            event.stopPropagation();
+          });
+
+          thumb.appendChild(link);
+        });
+
+    });
+  </script>
+
+</body>
+</html>

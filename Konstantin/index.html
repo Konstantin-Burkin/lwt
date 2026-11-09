@@ -1,0 +1,814 @@
+<!DOCTYPE html>
+<html lang="ru" dir="ltr">
+  <head>
+    <meta charset="utf-8" />
+    <title>Константин Буркин — фронтенд-разработчик</title>
+
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, maximum-scale=1"
+    />
+    <meta
+      name="description"
+      content="Портфолио фронтенд-разработчика: проекты, демо и контакты. HTML, CSS, JS, адаптив, Pixel Perfect, React."
+    />
+
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-96x96.png" />
+
+<link rel="stylesheet" href="/css/bootstrap.min.css">
+<link rel="stylesheet" href="/css/all.min.css">
+
+    <!-- Styles -->
+    <link rel="stylesheet" href="/css/style.css" />
+    <meta name="color-scheme" content="dark light" />
+
+    <!-- Yandex.Metrika counter -->
+    <script type="text/javascript">
+      (function(m, e, t, r, i, k, a) {
+        m[i] = m[i] || function() { (m[i].a = m[i].a || []).push(arguments) };
+        m[i].l = 1 * new Date();
+        for (var j = 0; j < document.scripts.length; j++) {
+          if (document.scripts[j].src === r) {
+            return;
+          }
+        }
+        k = e.createElement(t), a = e.getElementsByTagName(t)[0], k.async = 1, k.src = r, a.parentNode.insertBefore(k, a)
+      })(window, document, 'script', 'https://mc.yandex.ru/metrika/tag.js?id=105220135', 'ym');
+
+      ym(105220135, 'init', {
+        ssr: true,
+        webvisor: true,
+        clickmap: true,
+        ecommerce: "dataLayer",
+        accurateTrackBounce: true,
+        trackLinks: true
+      });
+    </script>
+    <noscript>
+      <div>
+        <img src="https://mc.yandex.ru/watch/105220135" style="position:absolute; left:-9999px;" alt="" />
+      </div>
+    </noscript>
+    <!-- /Yandex.Metrika counter -->
+  </head>
+  <body>
+    <a class="skip-link" href="#portfolio">Перейти к портфолио</a>
+
+    <!-- Header -->
+    <header id="header" class="site-header" role="banner">
+      <nav class="navbar navbar-expand-lg" aria-label="Основная навигация">
+        <div class="container-fluid px-4">
+          <!-- Логотип -->
+          <a class="navbar-brand fw-bold" href="/" aria-current="page">
+            <img
+              class="header__logo-test"
+              src="/assets/img/логотип2.png"
+              alt="Konstantin Burkin"
+              height="40"
+            />
+          </a>
+
+          <!-- Соцсети (мобильная версия) -->
+          <div
+            class="socials-mobile d-lg-none ms-auto d-flex align-items-center gap-3"
+            aria-label="Соцсети"
+          >
+            <a
+              href="https://t.me/mr_oks_k"
+              target="_blank"
+              rel="noopener"
+              aria-label="Telegram"
+            >
+              <i class="fa-brands fa-telegram"></i>
+            </a>
+            <a
+              href="https://github.com/Konstantin-Burkin"
+              target="_blank"
+              rel="noopener"
+              aria-label="GitHub"
+            >
+              <i class="fa-brands fa-github"></i>
+            </a>
+          </div>
+
+          <!-- Меню + соцсети (только десктоп) -->
+          <div
+            class="collapse navbar-collapse d-none d-lg-flex align-items-center"
+            id="navMain"
+          >
+            <ul class="navbar-nav ms-lg-4 gap-lg-2">
+              <li class="nav-item">
+                <a class="nav-link" href="/index.html">Главная</a>
+              </li>
+              <li class="nav-item">
+                <a
+                  class="nav-link"
+                  href="#portfolio"
+                  data-open="portfolio"
+                >
+                  Портфолио
+                </a>
+              </li>
+              <li class="nav-item">
+                <a
+                  class="hover-white hover-white-s"
+                  href="https://github.com/Konstantin-Burkin"
+                  target="_blank"
+                  rel="noopener"
+                >
+                  <em></em> GitHub
+                </a>
+              </li>
+            </ul>
+
+            <div class="ms-auto d-flex align-items-center">
+              <div class="socials-desktop" aria-label="Соцсети">
+                <ul class="mb-0">
+                  <li>
+                    <a
+                      href="https://t.me/mr_oks_k"
+                      target="_blank"
+                      rel="noopener"
+                      aria-label="Telegram"
+                    >
+                      <i class="fa-brands fa-telegram"></i>
+                    </a>
+                  </li>
+                  <li>
+                    <a
+                      href="https://github.com/Konstantin-Burkin"
+                      target="_blank"
+                      rel="noopener"
+                      aria-label="GitHub"
+                    >
+                      <i class="fa-brands fa-github"></i>
+                    </a>
+                  </li>
+                </ul>
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <main id="app" class="site-main" role="main">
+      <!-- ===== MAIN ===== -->
+      <section
+        id="main"
+        class="section hero active"
+        aria-label="Вступительный экран"
+      >
+        <div id="particles-js" aria-hidden="true"></div>
+
+        <div class="container-fluid h-100">
+          <div class="row h-100 g-0">
+            <div class="col-12 col-lg-8 hero-left d-flex align-items-center">
+              <div
+                class="hero-left__inner px-4 px-lg-5"
+                style="max-width: 1071px; width: 100%"
+              >
+                <span class="headline__subtitle">Давайте знакомиться</span>
+
+                <h1 class="title">
+                  <span class="title-prefix"
+                    >Я — Константин, фронтенд-разработчик.</span
+                  ><br />
+                  <span id="typed"></span>
+                </h1>
+
+                <!-- строки для Typed.js -->
+                <div id="typed-strings" class="visually-hidden">
+                  <p>верстаю Pixel-Perfect</p>
+                  <p>пишу чистый код</p>
+                  <p>собираю интерфейсы</p>
+                  <p>создаю адаптивные сайты</p>
+                  <p>делаю веб-приложения</p>
+                  <p>дорабатываю чужой код</p>
+                </div>
+
+                <p class="lead">
+                  Мой стек: HTML, CSS, адаптивная и кроссбраузерная вёрстка,
+                  Pixel Perfect, БЭМ, Bootstrap, Tilda, WordPress, JavaScript,
+                  TypeScript, React.js, Next.js, Redux, RxJs, Supabase, MongoDB,
+                  REST API, axios, Vite, Webpack, npm, Git, GitHub, ESLint,
+                  Prettier, Postman, Vercel, GSAP, Framer Motion, Three.js,
+                  Jira, YouTrack, Yougile, Figma.
+                </p>
+
+                <!-- CTA кнопки -->
+                <div class="intro__buttons actions">
+                  <a
+                    class="hover-white hover-white-s"
+                    href="#portfolio"
+                    data-open="portfolio"
+                  >
+                    <em></em> Смотреть проекты
+                  </a>
+                  <a
+                    class="hover-white hover-white-s"
+                    href="https://t.me/mr_oks_k"
+                    target="_blank"
+                    rel="noopener"
+                  >
+                    <em></em> Написать мне
+                  </a>
+                </div>
+              </div>
+            </div>
+
+            <aside class="col-12 col-lg-4 hero-right">
+              <div class="video-panel" aria-label="Превью">
+                <video
+                  class="video-panel__video"
+                  autoplay
+                  muted
+                  loop
+                  playsinline
+                  aria-hidden="true"
+                >
+                  <source src="/assets/video/dev.mp4" type="video/mp4" />
+                </video>
+              </div>
+            </aside>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===== PORTFOLIO ===== -->
+      <section
+        id="portfolio"
+        class="section portfolio"
+        aria-labelledby="portfolio-heading"
+      >
+        <div id="particles-portfolio" aria-hidden="true"></div>
+
+        <div class="container tabs-wrap">
+          <!-- Верхние контролы -->
+          <div class="inner__container">
+            <div class="container-fluid p-0">
+              <div class="row g-0">
+                <div class="col-12">
+                  <div class="menudata__controls">
+                    <div class="controls__content">
+                      <div class="container-fluid p-0">
+                        <div class="row g-0 align-items-center">
+                          <div class="col-8">
+                            <a
+                              href="#0"
+                              id="portfolio-back"
+                              class="btn-back btn-round-mobile btn-home btn-light-mobile hover-white hover-white-s"
+                              data-open="main"
+                            >
+                              <em></em><span class="btn-caption">Назад</span>
+                            </a>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                  <!-- /menudata__controls -->
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Заголовок -->
+          <header class="section-head text-center mb-4">
+            <h2 id="portfolio-heading" class="portfolio-title h1 fw-bold">
+              Портфолио
+            </h2>
+          </header>
+
+          <!-- Tabs (кнопки) -->
+          <ul
+            class="nav nav-tabs portfolio-tabs mb-5"
+            id="portfolioTabs"
+            role="tablist"
+          >
+            <li class="nav-item" role="presentation">
+              <button
+                class="portfolio-tab-btn hover-white hover-white-s active"
+                data-tab="all"
+                aria-selected="true"
+              >
+                <em></em>Все
+              </button>
+            </li>
+            <li class="nav-item" role="presentation">
+              <button
+                class="portfolio-tab-btn hover-white hover-white-s"
+                data-tab="sites"
+              >
+                <em></em>Сайты / Лендинги
+              </button>
+            </li>
+            <li class="nav-item" role="presentation">
+              <button
+                class="portfolio-tab-btn hover-white hover-white-s"
+                data-tab="code"
+              >
+                <em></em>Доработка кода
+              </button>
+            </li>
+          </ul>
+
+          <!-- Tabs content -->
+          <div class="inner__container">
+            <div class="tab-content tabs-show-all" id="portfolioTabContent">
+              <div class="tab-pane active" id="tab-sites" role="tabpanel">
+                <div
+                  class="container-fluid px-2 px-md-3 px-lg-4 works__gallery"
+                >
+                  <div class="row g-4 my-gallery" id="grid-sites">
+                    <!-- 1 — Sims Dynasty Tree -->
+                    <figure class="col-12 col-md-6 col-lg-4 my-gallery__item">
+                      <a
+                        class="links__image block-rounded-l"
+                        href="https://simsdynastytree.com/"
+                        target="_blank"
+                        rel="noopener"
+                      >
+                        <img
+                          src="/assets/img/dev/syms.png"
+                          class="my-gallery__image block-rounded-l"
+                          alt="Sims Dynasty Tree"
+                        />
+                      </a>
+                      <figcaption
+                        class="my-gallery__description block-rounded-l"
+                      >
+                        <h4>Sims Dynasty Tree</h4>
+                      </figcaption>
+                    </figure>
+
+                    <!-- 2 — Dalee Group -->
+                    <figure class="col-12 col-md-6 col-lg-4 my-gallery__item">
+                      <a
+                        class="links__image block-rounded-l"
+                        href="https://dalee-group.ru"
+                        target="_blank"
+                        rel="noopener"
+                      >
+                        <img
+                          src="/assets/img/dev/dalee.png"
+                          class="my-gallery__image block-rounded-l"
+                          alt="Dalee Group"
+                        />
+                      </a>
+                      <figcaption
+                        class="my-gallery__description block-rounded-l"
+                      >
+                        <h4>Dalee Group</h4>
+                      </figcaption>
+                    </figure>
+<figure class="col-12 col-md-6 col-lg-4 my-gallery__item">
+  <a
+    class="links__image block-rounded-l"
+    href="https://jeeptourkg.com"
+    target="_blank"
+    rel="noopener"
+  >
+    <img
+      src="/assets/img/dev/jeeptour.png"
+      class="my-gallery__image block-rounded-l"
+      alt="Джип Туры Кыргызстан"
+    />
+  </a>
+  <figcaption class="my-gallery__description block-rounded-l">
+    <h4>Джип Туры Кыргызстан</h4>
+  </figcaption>
+</figure>
+
+<!-- <figure class="col-12 col-md-6 col-lg-4 my-gallery__item">
+  <a
+    class="links__image block-rounded-l"
+    href="https://wrmatelier.com"
+    target="_blank"
+    rel="noopener"
+  >
+    <img
+      src="/assets/img/dev/wrm.png"
+      class="my-gallery__image block-rounded-l"
+      alt="WHATREALLY MATTERS"
+    />
+  </a>
+  <figcaption class="my-gallery__description block-rounded-l">
+    <h4>WHATREALLY MATTERS</h4>
+  </figcaption>
+</figure> -->
+                    <!-- 3 — LWT  -->
+                    <figure class="col-12 col-md-6 col-lg-4 my-gallery__item">
+                      <a
+                        class="links__image block-rounded-l"
+                        href="https://lastwagonteam.com/"
+                        target="_blank"
+                        rel="noopener"
+                      >
+                        <img
+                          src="/assets/img/dev/lwt.png"
+                          class="my-gallery__image block-rounded-l"
+                          alt="Last Wagon Team"
+                        />
+                      </a>
+                      <figcaption
+                        class="my-gallery__description block-rounded-l"
+                      >
+                        <h4>Last Wagon Team</h4>
+                      </figcaption>
+                    </figure>
+
+                    <!-- 4 — Oil Group (UZ) -->
+                    <figure class="col-12 col-md-6 col-lg-4 my-gallery__item">
+                      <a
+                        class="links__image block-rounded-l"
+                        href="https://oilgroup.uz/ru"
+                        target="_blank"
+                        rel="noopener"
+                      >
+                        <img
+                          src="/assets/img/dev/oil.png"
+                          class="my-gallery__image block-rounded-l"
+                          alt="Oil Group — Узбекистан"
+                        />
+                      </a>
+                      <figcaption
+                        class="my-gallery__description block-rounded-l"
+                      >
+                        <h4>Oil Group</h4>
+                      </figcaption>
+                    </figure>
+
+                    <!-- 5 — 3D Modeling Courses (Grid) -->
+                    <figure class="col-12 col-md-6 col-lg-4 my-gallery__item">
+                      <a
+                        class="links__image block-rounded-l"
+                        href="https://konstantin-burkin.github.io/Grid-3d-modeling-courses/"
+                        target="_blank"
+                        rel="noopener"
+                      >
+                        <img
+                          src="/assets/img/dev/3d.png"
+                          class="my-gallery__image block-rounded-l"
+                          alt="3D Modeling Courses — Grid"
+                        />
+                      </a>
+                      <figcaption
+                        class="my-gallery__description block-rounded-l"
+                      >
+                        <h4>3D Modeling Courses</h4>
+                      </figcaption>
+                    </figure>
+
+                    <!-- 6 — Blanchard -->
+                    <figure class="col-12 col-md-6 col-lg-4 my-gallery__item">
+                      <a
+                        class="links__image block-rounded-l"
+                        href="https://konstantin-burkin.github.io/Blanchard/"
+                        target="_blank"
+                        rel="noopener"
+                      >
+                        <img
+                          src="/assets/img/dev/blanchard.png"
+                          class="my-gallery__image block-rounded-l"
+                          alt="Blanchard"
+                        />
+                      </a>
+                      <figcaption
+                        class="my-gallery__description block-rounded-l"
+                      >
+                        <h4>Blanchard</h4>
+                      </figcaption>
+                    </figure>
+
+                    <!-- 7 — Evklid -->
+                    <figure class="col-12 col-md-6 col-lg-4 my-gallery__item">
+                      <a
+                        class="links__image block-rounded-l"
+                        href="https://konstantin-burkin.github.io/Evklid/"
+                        target="_blank"
+                        rel="noopener"
+                      >
+                        <img
+                          src="/assets/img/dev/evclid.png"
+                          class="my-gallery__image block-rounded-l"
+                          alt="Evklid"
+                        />
+                      </a>
+                      <figcaption
+                        class="my-gallery__description block-rounded-l"
+                      >
+                        <h4>Евклид</h4>
+                      </figcaption>
+                    </figure>
+
+                    <!-- 8 — Food -->
+                    <figure class="col-12 col-md-6 col-lg-4 my-gallery__item">
+                      <a
+                        class="links__image block-rounded-l"
+                        href="https://konstantin-burkin.github.io/Food-service/"
+                        target="_blank"
+                        rel="noopener"
+                      >
+                        <img
+                          src="/assets/img/dev/food.png"
+                          class="my-gallery__image block-rounded-l"
+                          alt="Food Service"
+                        />
+                      </a>
+                      <figcaption
+                        class="my-gallery__description block-rounded-l"
+                      >
+                        <h4>Сервис здорового питания</h4>
+                      </figcaption>
+                    </figure>
+
+                    <!-- 9 — Lumalend -->
+                    <figure class="col-12 col-md-6 col-lg-4 my-gallery__item">
+                      <a
+                        class="links__image block-rounded-l"
+                        href="http://svpark.tilda.ws"
+                        target="_blank"
+                        rel="noopener"
+                      >
+                        <img
+                          src="/assets/img/dev/lumalend.png"
+                          class="my-gallery__image block-rounded-l"
+                          alt="Lumalend"
+                        />
+                      </a>
+                      <figcaption
+                        class="my-gallery__description block-rounded-l"
+                      >
+                        <h4>Lumalend</h4>
+                      </figcaption>
+                    </figure>
+                  </div>
+                </div>
+              </div>
+
+              <div class="tab-pane" id="tab-code" role="tabpanel">
+                <div
+                  class="container-fluid px-2 px-md-3 px-lg-4 works__gallery"
+                >
+                  <div class="row g-4 my-gallery" id="grid-code">
+
+                    <!-- 2 — Vladtrek -->
+<figure class="col-12 col-md-6 col-lg-4 my-gallery__item">
+  <a
+    class="links__image block-rounded-l"
+    href="https://vladtrek.ru/tamozhennyj-kalkulyator"
+    target="_blank"
+    rel="noopener"
+  >
+    <img
+      src="/assets/img/dev/vladtreck.png"
+      class="my-gallery__image block-rounded-l"
+      alt="Владтрек"
+    />
+  </a>
+  <figcaption
+    class="my-gallery__description block-rounded-l"
+  >
+    <h4>Владтрек</h4>
+    <p>
+      Таможенный калькулятор для расчёта стоимости легковых автомобилей.
+    </p>
+  </figcaption>
+</figure>
+
+
+<!-- 3 — 7 Okean -->
+<figure class="col-12 col-md-6 col-lg-4 my-gallery__item">
+  <a
+    class="links__image block-rounded-l"
+    href="https://auto.7-okean.com/kalkulyator-stoimosti-avto"
+    target="_blank"
+    rel="noopener"
+  >
+    <img
+      src="/assets/img/dev/7o.png"
+      class="my-gallery__image block-rounded-l"
+      alt="7 Седьмой океан"
+    />
+  </a>
+  <figcaption
+    class="my-gallery__description block-rounded-l"
+  >
+    <h4>7 Седьмой океан</h4>
+    <p>
+      Калькулятор стоимости легковых автомобилей для физических лиц.
+    </p>
+  </figcaption>
+</figure>
+<figure class="col-12 col-md-6 col-lg-4 my-gallery__item">
+  <a
+    class="links__image block-rounded-l"
+    href="https://markaburo.ru/#calculator"
+    target="_blank"
+    rel="noopener"
+  >
+    <img
+      src="/assets/img/dev/markaburo.png"
+      class="my-gallery__image block-rounded-l"
+      alt="Калькулятор просчета стоимости"
+    />
+  </a>
+  <figcaption
+    class="my-gallery__description block-rounded-l"
+  >
+    <h4>MARKABURO</h4>
+    <p>
+      Калькулятор стоимости мерча.
+    </p>
+  </figcaption>
+</figure>
+https://markaburo.ru/
+                    <!-- 1 — PSI DDT -->
+                    <figure class="col-12 col-md-6 col-lg-4 my-gallery__item">
+                      <a
+                        class="links__image block-rounded-l"
+                        href="https://psi-ddt.ru/"
+                        target="_blank"
+                        rel="noopener"
+                      >
+                        <img
+                          src="/assets/img/dev/psi-ddt.ru.png"
+                          class="my-gallery__image block-rounded-l"
+                          alt="PSI DDT"
+                        />
+                      </a>
+                      <figcaption
+                        class="my-gallery__description block-rounded-l"
+                      >
+                        <h4>PSI-DDT.ru</h4>
+                        <p>
+                          Доработка кода, техподдержка сайта до переезда на
+                          Bitrix.
+                        </p>
+                      </figcaption>
+                    </figure>
+
+                    <!-- 2 — Vach Doctor -->
+                    <figure class="col-12 col-md-6 col-lg-4 my-gallery__item">
+                      <a
+                        class="links__image block-rounded-l"
+                        href="https://vachdoctor.ru/"
+                        target="_blank"
+                        rel="noopener"
+                      >
+                        <img
+                          src="/assets/img/dev/vachdoctor.ru.png"
+                          class="my-gallery__image block-rounded-l"
+                          alt="VachDoctor"
+                        />
+                      </a>
+                      <figcaption
+                        class="my-gallery__description block-rounded-l"
+                      >
+                        <h4>VachDoctor.ru</h4>
+                        <p>
+                          Подключение и настройка виджета Archimed, настройка
+                          записи к врачам.
+                        </p>
+                      </figcaption>
+                    </figure>
+
+                    <!-- 3 — ST Falcon -->
+                    <figure class="col-12 col-md-6 col-lg-4 my-gallery__item">
+                      <a
+                        class="links__image block-rounded-l"
+                        href="https://st-falcon.ru/"
+                        target="_blank"
+                        rel="noopener"
+                      >
+                        <img
+                          src="/assets/img/dev/st-falcon.ru.png"
+                          class="my-gallery__image block-rounded-l"
+                          alt="ST Falcon"
+                        />
+                      </a>
+                      <figcaption
+                        class="my-gallery__description block-rounded-l"
+                      >
+                        <h4>ST-Falcon.ru</h4>
+                        <p>Доработка анимации.</p>
+                      </figcaption>
+                    </figure>
+
+                    <!-- 4 — Ingresso Interiors -->
+                    <figure class="col-12 col-md-6 col-lg-4 my-gallery__item">
+                      <a
+                        class="links__image block-rounded-l"
+                        href="https://ingressointeriors.ru/"
+                        target="_blank"
+                        rel="noopener"
+                      >
+                        <img
+                          src="/assets/img/dev/ingressointeriors.ru.png"
+                          class="my-gallery__image block-rounded-l"
+                          alt="Ingresso Interiors"
+                        />
+                      </a>
+                      <figcaption
+                        class="my-gallery__description block-rounded-l"
+                      >
+                        <h4>IngressoInteriors.ru</h4>
+                        <p>Доработка анимации.</p>
+                      </figcaption>
+                    </figure>
+
+                    <!-- 5 — QADR AE -->
+                    <figure class="col-12 col-md-6 col-lg-4 my-gallery__item">
+                      <a
+                        class="links__image block-rounded-l"
+                        href="https://qadr.ae/"
+                        target="_blank"
+                        rel="noopener"
+                      >
+                        <img
+                          src="/assets/img/dev/qadr.ae.png"
+                          class="my-gallery__image block-rounded-l"
+                          alt="QADR AE"
+                        />
+                      </a>
+                      <figcaption
+                        class="my-gallery__description block-rounded-l"
+                      >
+                        <h4>QADR.ae</h4>
+                        <p>Shopify: кастомный шрифт, настройка анимаций.</p>
+                      </figcaption>
+                    </figure>
+
+                    <!-- 6 — Sourcing Intl -->
+                    <figure class="col-12 col-md-6 col-lg-4 my-gallery__item">
+                      <a
+                        class="links__image block-rounded-l"
+                        href="https://sourcingintl.fr/"
+                        target="_blank"
+                        rel="noopener"
+                      >
+                        <img
+                          src="/assets/img/dev/sourcingintl"
+                          class="my-gallery__image block-rounded-l"
+                          alt="Sourcing Intl France"
+                        />
+                      </a>
+                      <figcaption
+                        class="my-gallery__description block-rounded-l"
+                      >
+                        <h4>SourcingIntl.fr</h4>
+                        <p>
+                          Анимация появления элементов, оптимизация скорости.
+                        </p>
+                      </figcaption>
+                    </figure>
+
+                    <!-- 7 — SV Park -->
+                    <figure class="col-12 col-md-6 col-lg-4 my-gallery__item">
+                      <a
+                        class="links__image block-rounded-l"
+                        href="http://svpark.tilda.ws"
+                        target="_blank"
+                        rel="noopener"
+                      >
+                        <img
+                          src="/assets/img/dev/lumalend.png"
+                          class="my-gallery__image block-rounded-l"
+                          alt="SV Park — Tilda"
+                        />
+                      </a>
+                      <figcaption
+                        class="my-gallery__description block-rounded-l"
+                      >
+                        <h4>Lumalend</h4>
+                        <p>
+                          Кастомные решения Tilda: скрипты и адаптивные эффекты,
+                          CSS-анимации.
+                        </p>
+                      </figcaption>
+                    </figure>
+                  </div>
+                </div>
+              </div>
+
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Vendor -->
+ 
+    <script src="/js/bootstrap.bundle.min.js"></script>
+    <script src="/js/particles.min.js"></script>
+    <script src="/js/typed.umd.js"></script>
+
+
+    <script src="/js/script.js"></script>
+    
+
+  </body>
+</html>

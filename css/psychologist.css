@@ -1,0 +1,440 @@
+/* — добавить мягкий круг под фото как на скрине — */
+.bg {
+  background-color: #07051c;
+  opacity: 0.9;
+}
+
+.navbar-nav .nav-link.active,
+.navbar-nav .nav-link.show {
+  color: #fff;
+}
+
+.portrait-circle {
+  position: relative;
+  width: min(420px, 80vw);
+  aspect-ratio: 1/1;
+  margin: 0 auto 1rem;
+  border-radius: 50%;
+  padding: clamp(8px, 1.6vw, 14px);
+  background: radial-gradient(
+    120% 120% at 30% 20%,
+    rgba(255, 255, 255, 0.08),
+    rgba(255, 255, 255, 0.02)
+  );
+  box-shadow: 0 0 0 6px rgba(255, 255, 255, 0.06) inset,
+    0 12px 28px rgba(0, 0, 0, 0.45);
+}
+.portrait-circle img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 50%;
+  background: #0b0e14;
+}
+
+/* маленькие «чипы» */
+.chip {
+  display: inline-block;
+  padding: 0.4rem 0.7rem;
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  border-radius: 999px;
+  background: linear-gradient(
+    180deg,
+    rgba(255, 255, 255, 0.06),
+    rgba(255, 255, 255, 0.02)
+  );
+  font-size: 0.85rem;
+  color: #e9edf1;
+}
+
+/* документы */
+.edu-grid .edu-card {
+  display: block;
+  position: relative;
+  overflow: hidden;
+  background: #0b0e14;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+}
+.edu-grid .edu-card img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  transition: transform 0.35s ease;
+}
+.edu-grid .edu-card:hover img {
+  transform: scale(1.04);
+}
+.edu-card__caption {
+  position: absolute;
+  left: 10px;
+  bottom: 10px;
+  padding: 0.25rem 0.55rem;
+  border-radius: 999px;
+  background: rgba(0, 0, 0, 0.55);
+  font-size: 0.8rem;
+}
+
+/* прайс */
+.price-card {
+  background: #0f131a;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 16px;
+  padding: 1rem;
+}
+.price-card__row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0.6rem 0.2rem;
+  border-bottom: 1px dashed rgba(255, 255, 255, 0.12);
+}
+.price-card__row:last-child {
+  border-bottom: 0;
+}
+.price {
+  font-weight: 700;
+}
+
+/* список с аккуратными маркерами */
+.bullets li {
+  position: relative;
+  padding-left: 1.25rem;
+  margin: 0.4rem 0;
+}
+.bullets li::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 0.6rem;
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #f987d6, #a691cf);
+}
+
+/* лайтовый фуллскрин просмотр документов */
+.lightbox {
+  position: fixed;
+  inset: 0;
+  z-index: 1100;
+  background: rgba(7, 5, 28, 0.92);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  opacity: 0;
+  visibility: hidden;
+  transition: opacity 0.25s ease;
+}
+.lightbox.open {
+  opacity: 1;
+  visibility: visible;
+}
+.lightbox__img {
+  max-width: 92vw;
+  max-height: 90vh;
+  border-radius: 12px;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.6);
+}
+.lightbox__close {
+  position: fixed;
+  top: 20px;
+  right: 24px;
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  background: linear-gradient(
+    180deg,
+    rgba(255, 255, 255, 0.06),
+    rgba(255, 255, 255, 0.02)
+  );
+}
+.lightbox__close::before,
+.lightbox__close::after {
+  content: "";
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  width: 18px;
+  height: 2px;
+  background: #fff;
+  border-radius: 2px;
+}
+.lightbox__close::before {
+  transform: translate(-50%, -50%) rotate(45deg);
+}
+.lightbox__close::after {
+  transform: translate(-50%, -50%) rotate(-45deg);
+}
+
+/* чтобы в hero справа картинка центрировалась как видео */
+.object-cover-center-right {
+  object-fit: cover;
+  object-position: center right;
+}
+
+/* мобильные отступы */
+@media (max-width: 991.98px) {
+  .portrait-circle {
+    width: min(360px, 88vw);
+  }
+}
+/* ===== Lightbox (позиционирование стрелок и счётчика) ===== */
+.lightbox {
+  position: fixed;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(7, 5, 28, 0.72);
+  z-index: 2000;
+  opacity: 0;
+  visibility: hidden;
+  transition: opacity 0.25s ease, visibility 0.25s ease;
+}
+.lightbox.open {
+  opacity: 1;
+  visibility: visible;
+}
+
+.lightbox__wrap {
+  position: relative;
+  padding: clamp(14px, 2vw, 22px);
+  border-radius: 16px;
+  background: linear-gradient(
+    180deg,
+    rgba(255, 255, 255, 0.06),
+    rgba(255, 255, 255, 0.02)
+  );
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  box-shadow: 0 18px 60px rgba(0, 0, 0, 0.55);
+}
+
+/* Сцена с изображением/iframe */
+.lightbox__stage {
+  position: relative;
+  max-width: min(92vw, 1200px);
+  max-height: min(88vh, 900px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.lightbox__img,
+.lightbox__frame {
+  display: block;
+  max-width: min(92vw, 1200px);
+  max-height: min(80vh, 820px);
+  border: 0;
+  border-radius: 8px;
+  background: #0b0e14;
+}
+
+/* Кнопка закрытия */
+.lightbox__close {
+  position: absolute;
+  top: -36px;
+  right: -120px;
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  background: linear-gradient(
+    180deg,
+    rgba(255, 255, 255, 0.06),
+    rgba(255, 255, 255, 0.02)
+  );
+}
+.lightbox__close::before,
+.lightbox__close::after {
+  content: "";
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  width: 18px;
+  height: 2px;
+  background: #fff;
+  border-radius: 2px;
+  transform-origin: center;
+}
+.lightbox__close::before {
+  transform: translate(-50%, -50%) rotate(45deg);
+}
+.lightbox__close::after {
+  transform: translate(-50%, -50%) rotate(-45deg);
+}
+
+/* Большие стрелки — ПО ЦЕНТРУ СЛЕВА/СПРАВА ОТ ФОТО */
+.lightbox__nav {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  width: clamp(48px, 6vw, 64px);
+  height: clamp(48px, 6vw, 64px);
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  font: 700 clamp(28px, 3.8vw, 36px) / 1 Inter, system-ui, -apple-system,
+    Segoe UI, Roboto, Arial, sans-serif;
+  color: #fff;
+  background: rgba(0, 0, 0, 0.45);
+  border: 1px solid rgba(255, 255, 255, 0.35);
+  box-shadow: 0 8px 26px rgba(0, 0, 0, 0.45);
+  cursor: pointer;
+  transition: transform 0.15s ease, background 0.2s ease, border-color 0.2s ease;
+}
+.lightbox__nav:hover {
+  transform: translateY(-50%) scale(1.04);
+  background: rgba(0, 0, 0, 0.6);
+  border-color: #fff;
+}
+.lightbox__prev {
+  left: -72px;
+}
+.lightbox__next {
+  right: -72px;
+}
+
+/* На мобильных — прижимаем внутрь */
+@media (max-width: 640px) {
+  .lightbox__prev {
+    left: 8px;
+  }
+  .lightbox__next {
+    right: 8px;
+  }
+}
+
+/* СЧЁТЧИК — ПО ЦЕНТРУ СНИЗУ ПОД ФОТО */
+.lightbox__counter {
+  position: absolute;
+  left: 50%;
+  bottom: -28px;
+  transform: translateX(-50%);
+  font: 600 14px/1.2 Inter, system-ui, -apple-system, Segoe UI, Roboto, Arial,
+    sans-serif;
+  color: #e9edf1;
+  opacity: 0.9;
+  padding: 4px 10px;
+  border-radius: 999px;
+  background: rgba(0, 0, 0, 0.35);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  backdrop-filter: blur(6px);
+}
+
+/* Без мерцания при загрузке */
+.lightbox__img {
+  opacity: 1;
+  transition: opacity 0.2s ease;
+}
+
+/* ==== Портрет: универсально на всех брейкпоинтах ==== */
+.portrait-circle {
+  /* ширина безопасно сжимается/растёт, но не выходит за колонки */
+  width: clamp(220px, 62%, 380px);
+  max-width: 100%;
+  aspect-ratio: 1 / 1;
+  margin-inline: auto;
+  border-radius: 50%;
+  padding: 12px;
+  background: radial-gradient(
+    120% 120% at 20% 20%,
+    rgba(255, 255, 255, 0.18),
+    rgba(255, 255, 255, 0.05) 55%,
+    rgba(255, 255, 255, 0.02) 100%
+  );
+  border: 6px solid rgba(255, 255, 255, 0.85);
+  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.45),
+    0 0 24px rgba(249, 135, 214, 0.25);
+  overflow: hidden; /* <- важно, чтобы ничего не вылазило */
+}
+.portrait-circle img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 50%;
+  display: block;
+}
+
+/* точечный фикс именно для диапазона 1000–1200px */
+@media (min-width: 1000px) and (max-width: 1199.98px) {
+  .portrait-circle {
+    width: clamp(220px, 56%, 340px);
+  }
+}
+
+.text-muted {
+  color: #fff !important;
+  opacity: 0.8 !important;
+}
+
+/* cookie */
+.cookie-banner {
+  position: fixed;
+  bottom: 20px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: rgba(255, 255, 255, 0.1);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: 12px;
+  backdrop-filter: blur(12px);
+  padding: 1.2rem 1.6rem;
+  max-width: 480px;
+  color: #fff;
+  font-family: var(--font-main);
+  z-index: 9999;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.35);
+  animation: fadeInUp 0.4s ease;
+}
+.cookie-banner__inner {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+.cookie-banner__text {
+  font-size: 1rem;
+  line-height: 1.5;
+  text-align: center;
+}
+.cookie-banner__actions {
+  display: flex;
+  justify-content: center;
+  gap: 0.8rem;
+}
+.cookie-btn {
+  border-radius: 8px;
+  padding: 0.5rem 1.2rem;
+  font-family: var(--font-main);
+  font-size: 0.95rem;
+  cursor: pointer;
+  border: 1px solid transparent;
+  transition: all 0.25s ease;
+}
+.cookie-btn--primary {
+  background: linear-gradient(135deg, #f987d6, #a691cf);
+  color: #07051c;
+  font-weight: 600;
+}
+.cookie-btn--primary:hover {
+  filter: brightness(1.15);
+}
+.cookie-btn--ghost {
+  background: transparent;
+  border: 1px solid rgba(255, 255, 255, 0.4);
+  color: #fff;
+}
+.cookie-btn--ghost:hover {
+  background: rgba(255, 255, 255, 0.15);
+}
+@keyframes fadeInUp {
+  from {opacity: 0; transform: translate(-50%, 20px);}
+  to {opacity: 1; transform: translate(-50%, 0);}
+}
+
+@media (min-width: 320px) and (max-width: 480px) {
+  .mt-3 {
+    margin-top: 1rem !important;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+}
