@@ -216,7 +216,7 @@ body {
   .intro__header {
     height: auto;
     min-height: 495px;
-    background-image: url("/assets/img/фон.png");
+    background-image: url("../assets/img/фон.png");
   }
 }
 
@@ -225,7 +225,7 @@ body {
   .intro__header {
     height: auto !important;
     min-height: 175px !important;
-    background-image: url("/assets/img/фон700.png");
+    background-image: url("../assets/img/фон700.png");
   }
   .headline__text { width: 90%; font-size: 0.8rem; }
   .headline h1 { font-size: 1.6rem; }
@@ -236,7 +236,7 @@ body {
   .intro__header {
     height: auto !important;
     min-height: 127px !important;
-    background-image: url("/assets/img/фон480.png");
+    background-image: url("../assets/img/фон480.png");
   }
 
   .page-lwt .headline__text { max-width: 80%; margin: 0 auto; }

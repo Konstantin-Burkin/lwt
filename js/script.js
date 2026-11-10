@@ -1,4 +1,7 @@
 (() => {
+  // Resolve paths from this script so root and project GitHub Pages both work.
+  const SITE_ROOT = new URL("../", document.currentScript.src).pathname;
+
   const prefersReduced =
     typeof window.matchMedia === "function"
       ? window.matchMedia("(prefers-reduced-motion: reduce)").matches
@@ -109,13 +112,13 @@
   }
 
   const STORAGE_KEY = "site_lang";
-  const BASE = "/Alena/";
-  const EN_PATH = "/Alena/en/";
+  const BASE = SITE_ROOT + "Alena/";
+  const EN_PATH = SITE_ROOT + "Alena/en/";
 
   function inAlenaScope() {
     const p = location.pathname || "/";
 
-    return p === "/Alena" || p.startsWith("/Alena/");
+    return p === BASE.slice(0, -1) || p.startsWith(BASE);
   }
 
   function getCurrentLangByPath() {
@@ -166,7 +169,7 @@
 
     const isExplicitEn = p.startsWith(EN_PATH);
     const isExplicitRu =
-      p === BASE || p === "/Alena/";
+      p === BASE || p === BASE.slice(0, -1);
 
     if (!saved) {
       if (isExplicitEn) return;
@@ -503,7 +506,7 @@
       document.createElement("script");
 
     script.src =
-      "/js/particles.min.js";
+      SITE_ROOT + "js/particles.min.js";
 
     script.async = true;
 

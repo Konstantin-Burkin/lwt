@@ -11,7 +11,7 @@ html {
     font-family: "Font Awesome 5 Brands";
     font-style: normal;
     font-weight: 400;
-    src: url("/webfonts/fa-brands-400.woff2") format("woff2");
+    src: url("../webfonts/fa-brands-400.woff2") format("woff2");
     font-display: swap;
 }
 
@@ -19,7 +19,7 @@ html {
     font-family: "Font Awesome 5 Free";
     font-style: normal;
     font-weight: 900;
-    src: url("/webfonts/fa-solid-900.woff2") format("woff2");
+    src: url("../webfonts/fa-solid-900.woff2") format("woff2");
     font-display: swap;
 }
 
@@ -27,7 +27,7 @@ html {
     font-family: "Font Awesome 5 Free";
     font-style: normal;
     font-weight: 400;
-    src: url("/webfonts/fa-regular-400.woff2") format("woff2");
+    src: url("../webfonts/fa-regular-400.woff2") format("woff2");
     font-display: swap;
 }
 
@@ -1109,7 +1109,7 @@ h2 {
   color: #e3f6e9 !important;
 }
 .intro__header {
-  background-image: url("/assets/img/фон.png");
+  background-image: url("../assets/img/фон.png");
   background-repeat: no-repeat;
   background-position: center;
   background-size: cover;
@@ -1588,7 +1588,7 @@ iframe {
   .page-lwt .intro__header{
     height:auto;
     min-height:495px;
-    background: url("/img/фон.png");
+    background: url("../assets/img/фон.png");
     background-repeat: no-repeat;
     background-size: cover;
   }
@@ -1599,7 +1599,7 @@ iframe {
   .page-lwt .intro__header{
     height:auto !important;
     min-height:175px !important;
-    background: url("/img/фон700.png") no-repeat center top / cover;
+    background: url("../assets/img/фон700.png") no-repeat center top / cover;
   }
 }
 
@@ -1608,7 +1608,7 @@ iframe {
   .page-lwt .intro__header{
     height:auto !important;
     min-height:127px !important;
-    background: url("/img/фон480.png") ;
+    background: url("../assets/img/фон480.png") ;
     background-repeat: no-repeat;
   }
 }
@@ -1618,7 +1618,7 @@ iframe {
   .intro__header {
     height: auto !important;
     min-height: 127px !important;
-    background-image: url("/assets/img/фон480.png");
+    background-image: url("../assets/img/фон480.png");
   }
 
   .page-lwt .headline__text { max-width: 80%; margin: 0 auto; }
